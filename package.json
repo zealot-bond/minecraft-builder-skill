@@ -1,22 +1,22 @@
 {
   "name": "minecraft-builder-skill",
-  "version": "2.0.0",
-  "description": "Design, build, validate, quality-gate, texture-render and paste stunning Minecraft Java structures.",
+  "version": "3.0.0",
+  "description": "Litematica-native AI architect skill & toolkit for Minecraft Java 26.3 (.litematic + .schem, 3D coordinate viewer, X/Y/Z slicer, verifier, surgical editor, MCP server & Web Studio).",
   "license": "MIT",
   "type": "module",
   "bin": {
-    "shulkr-shot": "scripts/shulkr_shot.mjs",
-    "mc-render": "scripts/render_textured.mjs"
+    "lit-render": "scripts/render_textured.mjs",
+    "lit-studio": "scripts/studio_server.mjs"
   },
   "engines": {
-    "node": ">=21"
+    "node": ">=20"
   },
   "scripts": {
-    "shot": "node scripts/shulkr_shot.mjs",
+    "setup": "python3 scripts/install.py",
     "render": "node scripts/render_textured.mjs",
-    "validate": "python3 scripts/validate.py",
-    "quality": "python3 scripts/quality.py",
-    "query": "python3 scripts/nbt_query.py",
+    "studio": "node scripts/studio_server.mjs",
+    "lit": "python3 scripts/lit.py",
+    "mcp": "python3 scripts/lit_mcp.py",
     "test": "python3 -m unittest discover -s tests -v"
   },
   "dependencies": {
@@ -26,7 +26,17 @@
     "vite": "^5.4.14"
   },
   "keywords": [
-    "minecraft", "structure", "nbt", "schematic", "fawe", "worldedit",
-    "agent", "skill", "claude", "lodestone", "spawn", "builder"
+    "minecraft",
+    "litematica",
+    "litematic",
+    "schem",
+    "schematic",
+    "worldedit",
+    "fawe",
+    "mcp",
+    "agent-skill",
+    "antigravity",
+    "claude-code",
+    "codex"
   ]
 }

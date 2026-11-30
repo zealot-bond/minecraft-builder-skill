@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "lit-mcp": {
+      "command": "python3",
+      "args": [
+        "/ABSOLUTE/PATH/TO/minecraft-builder-skill/scripts/lit_mcp.py"
+      ],
+      "disabled": false
+    }
+  }
+}

@@ -1,19 +1,10 @@
-*.mca
-*.mcr
-*.litematic
+node_modules/
+.cache/
 __pycache__/
 *.pyc
-node_modules/
-renders/
-examples/**/*.nbt
-!examples/**/.gitkeep
-_tile.png
-*.log
 .DS_Store
-
-# Extracted third-party build assets (from all-builds.zip). Not redistributed:
-# regenerate locally with: python3 scripts/extract_all_builds.py ~/Downloads/all-builds.zip
-assets/
-
-# Third-party build files (reference packs) - not redistributed, see ASSETS.md
-examples/**/*.schem
+tmp/
+renders/
+asset_shots/
+examples/*/renders/
+examples/*/out/

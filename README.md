@@ -1,44 +1,95 @@
-# minecraft-builder-skill (v2 — Design-First + Verified)
+# minecraft-builder-skill (v3.2 — Pro Studio Litematica AI Architect)
 
-An AI agent skill & procedural toolkit (`mckit`) that turns prompts like *"create a 50x50 cool spawn"* into **richly composed, themed, watertight, zero-dead-space Minecraft Java schematics** — backed by real-texture WebGL rendering and two strict gates that block both broken blocks *and* lazy flat slabs.
+Give your AI coding agent (**Antigravity, OpenCode / OpenCode Rune, Claude Code, Codex, Cursor, Windsurf**) its own headless **[Litematica (`sakura-ryoko/litematica` 26.3)](https://github.com/sakura-ryoko/litematica)** engine, **266 bundled commercial-grade studio `.litematic` assets** with a mandatory palette/interior customizer, a **24+ shot HD WebGL studio photography rig**, **3D coordinate & cross-section eyes**, and **surgical schematic editor** — exporting ready-to-use **`.litematic`** and **`.schem`** files with zero misplaced blocks and zero AI slop.
+
+---
+
+## Why v3.2?
+
+Most AI Minecraft builders fail in one of two ways:
+1. **Blind coordinates & AI slop:** They write raw `setblock` loops without visual/spatial feedback, producing flat neon concrete pancakes, empty concrete cubes, 1×1 stick lollipop trees, TV-static random block scatter, backward stairs, half-doors, and floating lanterns.
+2. **Cookie-cutter templates:** They copy raw prefabs without adapting them to the user's requested theme, biome, or interiors.
+
+**v3.2 solves both:**
+- **Native Headless Litematica 26.3 Engine (`scripts/litkit/`):** Multi-region `LitematicaProject` & `SubRegionPlacement` with 2-level `Mirror` + `Rotation` (including Litematica's corner-stair, 180°-rail, and double-chest bugfix mixins), vanilla auto-cornering stairs, atomic doors/beds/double-chests/signs/banners, and embedded **`120×120` ARGB preview thumbnails** inside every `.litematic` file.
+- **266 Bundled Pro Studio Assets + Mandatory Customizer (`assets/` + `litkit.assets`):** Sculpted studio trees (`17–75` blocks tall), multi-gabled houses (`17–30` blocks tall), spawn medallions, boulders, and sky islands — paired with `customize_asset(...)` (blockstate-preserving palette remapper), `furnish_studio_house_interior(...)` (wall-safe auto-hollowing + doorway + full interior furnishing), and `attach_swing_to_tree(...)`.
+- **24+ Shot HD Studio Photography Rig (`lit render --rig full` & `lit shot-asset`):** Real-texture WebGL studio renders from establishing, aerial, golden-hour, starry-night, **4 player eye-level walkthrough angles**, and **automatic 2-angle close-ups of every SubRegion structure** — plus 4-angle per-asset & interior cutaway verification (`lit shot-asset`).
+- **Working Dual Export (`.litematic` + `.schem`):** Exports spec-compliant `.litematic` (V7 for MC `26.3` / `1.21+`, or V6 for `1.20.4`) **and** Sponge `.schem` (V3 & V2 for WorldEdit / FAWE) verified by an automated anti-slop & physics verifier (`lit verify`).
+- **Spatial Eyes, Surgical Editing & CCVaults (`lit inspect`, `lit slice`, `lit edit`, `lit palette`):** Annotated `X / Y / Z` blueprint slices, zero-rebuild material swaps keeping properties, and [CCVaults](https://ccvaults.com/) + Minecraft texture palette moodboards.
+
+---
+
+## 1-Minute Setup (Linux, macOS, Windows)
+
+### Requirements
+- **Python 3.10+** (zero mandatory pip packages! Optional `pip install Pillow` enables 2D blueprint PNGs & palette moodboards)
+- **Node 20+** *(optional — enables real-texture 3D WebGL renders via `lit render` & interactive `lit studio`)*
 
 ```bash
-# 1. Generate the flagship 150x150 production spawn (.nbt + Sponge .schem)
-python3 examples/06-grand-haven-150x150/build.py
+git clone https://github.com/zealot-bond/minecraft-builder-skill.git
+cd minecraft-builder-skill
 
-# 2. GATE 1 (Structural): 0 floating leaves, 0 water leaks, persistent leaves, valid supports
-python3 scripts/validate.py examples/06-grand-haven-150x150/grand-haven-spawn.nbt --strict
+# Optional: install WebGL renderer & Litematica Web Studio dependencies
+npm install
 
-# 3. GATE 2 (Anti-Empty Quality): 0 dead zone cells, terrain relief, hero landmark, lighting, coherence
-python3 scripts/quality.py examples/06-grand-haven-150x150/grand-haven-spawn.nbt
+# Auto-install Skill + zero-dependency `lit-mcp` server into Antigravity / Claude / Codex / Cursor
+python3 scripts/install.py
+```
 
-# 4. Render real-texture views (hero, top, 4 corners, player eye-level, night + custom cameras)
-node scripts/render_textured.mjs examples/06-grand-haven-150x150/grand-haven-spawn.nbt \
-        --outdir examples/06-grand-haven-150x150/renders
+---
 
-# 5. Run unit tests (verifies toolkit, 371-asset library, .schem IO, ponds, trees & quality gate)
+## CLI & MCP Toolkit Quickstart
+
+```bash
+# Inspect 3D spatial coordinate map & sub-regions
+python3 scripts/lit.py inspect examples/01-clockwork-observatory/clockwork-observatory.litematic
+
+# Slice an interior floorplan (Y) or elevation cross-section (X / Z) with coordinate rulers
+python3 scripts/lit.py slice examples/01-clockwork-observatory/clockwork-observatory.litematic \
+        --axis y --at 2 --png slices/floor_y2.png
+
+# Verify 0 floating clusters, 0 unsupported blocks, 0 fluid leaks & valid multi-blocks
+python3 scripts/lit.py verify examples/01-clockwork-observatory/clockwork-observatory.litematic
+
+# Print Survival Material List (Total, Stacks & Shulker Boxes)
+python3 scripts/lit.py materials examples/01-clockwork-observatory/clockwork-observatory.litematic
+
+# Surgically re-theme a sub-region while preserving every stair/slab/wall orientation!
+python3 scripts/lit.py edit build.litematic replace \
+        --from waxed_copper_block --to waxed_oxidized_copper --region copper_dome --out oxidized.litematic
+
+# Convert between .litematic, Sponge .schem (v3 or v2), and Vanilla .nbt (26.3 down to 1.20.1)
+python3 scripts/lit.py convert build.litematic build.schem --mc-version 26.3 --schem-version 3
+
+# Browse the 266 bundled studio assets (trees, houses, spawn points, rocks, sky islands)
+python3 scripts/lit.py assets --category houses --limit 20
+
+# Take 4 close-up HD verification photos of any customized structure (or interior cutaway!)
+python3 scripts/lit.py shot-asset out/assets/house_manor.litematic --outdir renders/house_manor
+python3 scripts/lit.py shot-asset out/assets/house_manor.litematic --outdir renders/house_manor_int --cutaway y:0..6
+
+# Render full 24+ HD studio photography rig (hero, aerial, night, 4 eye-level, all SubRegion close-ups)
+python3 scripts/lit.py render build.litematic --rig full --ground-y 6 --outdir renders/
+
+# Launch interactive Litematica Web Studio in your browser
+python3 scripts/lit.py studio build.litematic --port 4173
+
+# Run the unit & round-trip test suite
 npm test
 ```
 
-## Why v2 Exists
+---
 
-v1 of this skill only encoded *defect avoidance* from a single flat-arena project — so when asked for a *"50x50 cool spawn"*, agents played it safe and emitted a flat, mostly-empty square that scored a perfect `PASS`.
+## Diverse v3.2 Showcase Examples (`examples/`)
 
-v2 keeps every byte-level NBT and structural correctness invariant and adds the missing half:
-1. **Art-Director Pipeline (`SKILL.md`, `templates/design.md`):** Auto-picks a vivid theme (`sakura`, `samurai`, `golden_autumn`, `futuristic`, `vanilla_plus`, `fantasy`), runs web searches for inspiration, brainstorms 12+ features, and maps every cell of the plot in a `ZoneGrid` before placing a single block.
-2. **High-Level Procedural Toolkit (`scripts/mckit/`):**
-   - `Canvas` with named `with c.part(...):` hierarchy, automatic fence/wall/pane connections, and `.manifest.json` export.
-   - `terrain`: sculpted standalone islands with craggy undersides, 100% watertight koi ponds with lily pads & submerged glow, rock-cradled waterfalls, curved Bézier paths, mossy boulders, and meadow flora.
-   - `trees`: 9 organic tree species (`sakura`, `giant_oak`, `weeping_willow`, `japanese_pine`, `autumn_maple`, `birch_grove`, `spruce`, `azalea`, `neon_tree`) + `bamboo_clump` with flared roots, 6-connected tapered limbs, "cluster & subtract" canopies, and horizontal swing branches.
-   - `props`: 3-tier Pagoda Shrines, Holo Energy Spires, arched Drum Bridges, Torii Gates, Campfire Camps (with cooking spits, log benches & striped A-frame tents), Tea Pavilions, Fishing Piers, Market Stalls, Zen Rock Gardens, Tree Swings, Tōrō Lanterns, Benches & Compass Spawn Pads.
-3. **Anti-Emptiness Gate (`scripts/quality.py`):** Rejects flat slabs, single-block monocultures, missing landmarks, unlit builds, and empty zone cells (emitting `renders/quality-heatmap.png` so the agent sees exactly which chunk needs work).
-4. **Headless Real-Texture Renderer (`scripts/render_textured.mjs`):** Renders daytime, golden-hour, night-time, bird's-eye, 4-corner, and player-eye views with real Minecraft block models & textures via `@mattzh72/lodestone` + Three.js, paired with an 8-axis visual critique rubric (`references/critique-rubric.md`).
+Every example in `examples/` is built with `litkit` sub-regions, passes `lit verify` with `0` errors, and exports both `.litematic` and `.schem` files:
+1. **`examples/01-clockwork-observatory/`** — Multi-story Steampunk Astronomical Observatory with revolved oxidized-copper dome, brass/copper gearwork, brass refractor telescope protruding through the dome slit, spiral staircase, and library interior.
+2. **`examples/02-gothic-reliquary-chapel/`** — Pointed-arch Gothic Reliquary Chapel using mirrored Litematica `SubRegionPlacement` flying buttresses, quadripartite ribbed nave vaults, stained-glass rose window, altar, and vaulted crypt.
+3. **`examples/03-sunken-dwarven-forge/`** — Industrial Basalt & Tuff Dwarven Foundry featuring contained molten lava channels, anvil/hopper trip-hammers, overhead chain crane, blast furnaces, and mezzanine walkways.
+4. **`examples/04-pink-blossom-spawn-100x100/`** — Pro-studio `100×100` Pink Blossom & Lush Greenery Spawn featuring an exact flat `10×10` joining center, smooth clustered stonework pathways, 3 uniquely customized & fully furnished studio houses, 7 sculpted 22–47 block green & cherry trees with hanging swings, warm lanterns, balloon launch pad + rising hot air balloon, small flying biplane, and crisp sunlit white clouds.
 
-## Requirements
+---
 
-- **Python 3.9+** (stdlib only; `Pillow` for `quality-heatmap.png` / fallback `render3d.py`)
-- **Node 21+** (`npm install` installs `@mattzh72/lodestone`, `three`, `gl-matrix`, `vite`) + Chromium (`chrome-headless-shell` / `chromium` auto-detected) for `scripts/render_textured.mjs`
+## License & Credits
 
-## Credits & Licence
-
-MIT (`LICENSE`). Builds on [`wzhaoMS/minecraft-builder-skill`](https://github.com/wzhaoMS/minecraft-builder-skill) and [`mattzh72/minecraft-builder-skill`](https://github.com/mattzh72/minecraft-builder-skill) (`@mattzh72/lodestone`); see `CREDITS.md` and `vendor/`.
+MIT (`LICENSE`). See [CREDITS.md](./CREDITS.md) for [`sakura-ryoko/litematica`](https://github.com/sakura-ryoko/litematica), [`@mattzh72/lodestone`](https://www.npmjs.com/package/@mattzh72/lodestone), and [CCVaults](https://ccvaults.com/).

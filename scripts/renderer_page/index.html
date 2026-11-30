@@ -1,26 +1,102 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <title>Minecraft Builder Textured Renderer</title>
-    <style>
-      html, body {
-        margin: 0;
-        padding: 0;
-        width: 100%;
-        height: 100%;
-        overflow: hidden;
-        background: #10141c;
-      }
-      #render-canvas {
-        display: block;
-        width: 100vw;
-        height: 100vh;
-      }
-    </style>
-  </head>
-  <body>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Litematica 3D Studio & Coordinate Renderer</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #10151d;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      color: #e6edf3;
+    }
+    #stage {
+      position: relative;
+      width: 100vw;
+      height: 100vh;
+    }
+    #render-canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+    #hud-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+    #studio-panel {
+      display: none;
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 310px;
+      max-height: calc(100vh - 28px);
+      overflow-y: auto;
+      background: rgba(16, 21, 29, 0.90);
+      border: 1px solid rgba(110, 140, 180, 0.35);
+      border-radius: 10px;
+      padding: 14px;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 10px 28px rgba(0,0,0,0.45);
+      z-index: 20;
+      font-size: 12px;
+    }
+    #studio-panel h2 {
+      margin: 0 0 6px 0;
+      font-size: 14px;
+      color: #79c0ff;
+    }
+    .studio-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin: 7px 0;
+    }
+    .studio-btn {
+      background: #1f6feb;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      padding: 6px 10px;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 11px;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .studio-btn.secondary {
+      background: #30363d;
+    }
+    .mat-list {
+      margin-top: 8px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 8px;
+      max-height: 220px;
+      overflow-y: auto;
+    }
+    .mat-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 2px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+    }
+  </style>
+</head>
+<body>
+  <div id="stage">
     <canvas id="render-canvas"></canvas>
-    <script type="module" src="./main.js"></script>
-  </body>
+    <canvas id="hud-canvas"></canvas>
+    <div id="studio-panel"></div>
+  </div>
+  <script type="module" src="./main.js"></script>
+</body>
 </html>

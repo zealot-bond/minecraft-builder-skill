@@ -1,0 +1,5389 @@
+{
+  "version": "3.2",
+  "categories": {
+    "trees_oak": 60,
+    "trees_colossal": 38,
+    "trees_mixed": 35,
+    "houses": 60,
+    "sky_islands": 32,
+    "spawn_points": 16,
+    "rocks": 25
+  },
+  "assets": [
+    {
+      "id": "trees_oak/trees_oak_01",
+      "category": "trees_oak",
+      "name": "trees_oak_01",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_01.litematic",
+      "size": [
+        22,
+        47,
+        19
+      ],
+      "blocks": 3304,
+      "top_blocks": [
+        "azalea_leaves",
+        "oak_leaves",
+        "moss_block",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_02",
+      "category": "trees_oak",
+      "name": "trees_oak_02",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_02.litematic",
+      "size": [
+        22,
+        47,
+        19
+      ],
+      "blocks": 3304,
+      "top_blocks": [
+        "azalea_leaves",
+        "moss_block",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_03",
+      "category": "trees_oak",
+      "name": "trees_oak_03",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_03.litematic",
+      "size": [
+        22,
+        47,
+        19
+      ],
+      "blocks": 3304,
+      "top_blocks": [
+        "jungle_leaves",
+        "oak_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_04",
+      "category": "trees_oak",
+      "name": "trees_oak_04",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_04.litematic",
+      "size": [
+        22,
+        47,
+        19
+      ],
+      "blocks": 3304,
+      "top_blocks": [
+        "mangrove_leaves",
+        "birch_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_05",
+      "category": "trees_oak",
+      "name": "trees_oak_05",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_05.litematic",
+      "size": [
+        22,
+        47,
+        19
+      ],
+      "blocks": 3304,
+      "top_blocks": [
+        "cherry_leaves",
+        "pink_concrete_powder",
+        "pink_wool",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_06",
+      "category": "trees_oak",
+      "name": "trees_oak_06",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_06.litematic",
+      "size": [
+        19,
+        39,
+        18
+      ],
+      "blocks": 2035,
+      "top_blocks": [
+        "azalea_leaves",
+        "oak_leaves",
+        "moss_block",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_07",
+      "category": "trees_oak",
+      "name": "trees_oak_07",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_07.litematic",
+      "size": [
+        19,
+        39,
+        18
+      ],
+      "blocks": 2035,
+      "top_blocks": [
+        "azalea_leaves",
+        "moss_block",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_08",
+      "category": "trees_oak",
+      "name": "trees_oak_08",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_08.litematic",
+      "size": [
+        19,
+        39,
+        18
+      ],
+      "blocks": 2035,
+      "top_blocks": [
+        "oak_leaves",
+        "jungle_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_09",
+      "category": "trees_oak",
+      "name": "trees_oak_09",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_09.litematic",
+      "size": [
+        19,
+        39,
+        18
+      ],
+      "blocks": 2035,
+      "top_blocks": [
+        "mangrove_leaves",
+        "birch_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_10",
+      "category": "trees_oak",
+      "name": "trees_oak_10",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_10.litematic",
+      "size": [
+        19,
+        39,
+        18
+      ],
+      "blocks": 2035,
+      "top_blocks": [
+        "cherry_leaves",
+        "pink_concrete_powder",
+        "pink_wool",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_11",
+      "category": "trees_oak",
+      "name": "trees_oak_11",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_11.litematic",
+      "size": [
+        20,
+        33,
+        19
+      ],
+      "blocks": 1938,
+      "top_blocks": [
+        "azalea_leaves",
+        "oak_leaves",
+        "moss_block",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_12",
+      "category": "trees_oak",
+      "name": "trees_oak_12",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_12.litematic",
+      "size": [
+        20,
+        33,
+        19
+      ],
+      "blocks": 1938,
+      "top_blocks": [
+        "azalea_leaves",
+        "moss_block",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_13",
+      "category": "trees_oak",
+      "name": "trees_oak_13",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_13.litematic",
+      "size": [
+        20,
+        33,
+        19
+      ],
+      "blocks": 1938,
+      "top_blocks": [
+        "oak_leaves",
+        "jungle_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_14",
+      "category": "trees_oak",
+      "name": "trees_oak_14",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_14.litematic",
+      "size": [
+        20,
+        33,
+        19
+      ],
+      "blocks": 1938,
+      "top_blocks": [
+        "mangrove_leaves",
+        "birch_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_15",
+      "category": "trees_oak",
+      "name": "trees_oak_15",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_15.litematic",
+      "size": [
+        20,
+        33,
+        19
+      ],
+      "blocks": 1938,
+      "top_blocks": [
+        "cherry_leaves",
+        "pink_concrete_powder",
+        "pink_wool",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_16",
+      "category": "trees_oak",
+      "name": "trees_oak_16",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_16.litematic",
+      "size": [
+        17,
+        33,
+        17
+      ],
+      "blocks": 1698,
+      "top_blocks": [
+        "azalea_leaves",
+        "oak_leaves",
+        "moss_block",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_17",
+      "category": "trees_oak",
+      "name": "trees_oak_17",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_17.litematic",
+      "size": [
+        17,
+        33,
+        17
+      ],
+      "blocks": 1698,
+      "top_blocks": [
+        "azalea_leaves",
+        "moss_block",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_18",
+      "category": "trees_oak",
+      "name": "trees_oak_18",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_18.litematic",
+      "size": [
+        17,
+        33,
+        17
+      ],
+      "blocks": 1698,
+      "top_blocks": [
+        "oak_leaves",
+        "jungle_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_19",
+      "category": "trees_oak",
+      "name": "trees_oak_19",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_19.litematic",
+      "size": [
+        17,
+        33,
+        17
+      ],
+      "blocks": 1698,
+      "top_blocks": [
+        "mangrove_leaves",
+        "birch_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_20",
+      "category": "trees_oak",
+      "name": "trees_oak_20",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_20.litematic",
+      "size": [
+        17,
+        33,
+        17
+      ],
+      "blocks": 1698,
+      "top_blocks": [
+        "cherry_leaves",
+        "pink_concrete_powder",
+        "pink_wool",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_21",
+      "category": "trees_oak",
+      "name": "trees_oak_21",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_21.litematic",
+      "size": [
+        17,
+        25,
+        17
+      ],
+      "blocks": 1456,
+      "top_blocks": [
+        "azalea_leaves",
+        "moss_block",
+        "oak_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_22",
+      "category": "trees_oak",
+      "name": "trees_oak_22",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_22.litematic",
+      "size": [
+        17,
+        25,
+        17
+      ],
+      "blocks": 1456,
+      "top_blocks": [
+        "azalea_leaves",
+        "moss_block",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_23",
+      "category": "trees_oak",
+      "name": "trees_oak_23",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_23.litematic",
+      "size": [
+        17,
+        25,
+        17
+      ],
+      "blocks": 1456,
+      "top_blocks": [
+        "oak_leaves",
+        "jungle_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_24",
+      "category": "trees_oak",
+      "name": "trees_oak_24",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_24.litematic",
+      "size": [
+        17,
+        25,
+        17
+      ],
+      "blocks": 1456,
+      "top_blocks": [
+        "mangrove_leaves",
+        "birch_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_25",
+      "category": "trees_oak",
+      "name": "trees_oak_25",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_25.litematic",
+      "size": [
+        17,
+        25,
+        17
+      ],
+      "blocks": 1456,
+      "top_blocks": [
+        "cherry_leaves",
+        "pink_concrete_powder",
+        "pink_wool",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_26",
+      "category": "trees_oak",
+      "name": "trees_oak_26",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_26.litematic",
+      "size": [
+        17,
+        23,
+        19
+      ],
+      "blocks": 1407,
+      "top_blocks": [
+        "azalea_leaves",
+        "moss_block",
+        "oak_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_27",
+      "category": "trees_oak",
+      "name": "trees_oak_27",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_27.litematic",
+      "size": [
+        17,
+        23,
+        19
+      ],
+      "blocks": 1407,
+      "top_blocks": [
+        "azalea_leaves",
+        "moss_block",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_28",
+      "category": "trees_oak",
+      "name": "trees_oak_28",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_28.litematic",
+      "size": [
+        17,
+        23,
+        19
+      ],
+      "blocks": 1407,
+      "top_blocks": [
+        "jungle_leaves",
+        "oak_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_29",
+      "category": "trees_oak",
+      "name": "trees_oak_29",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_29.litematic",
+      "size": [
+        17,
+        23,
+        19
+      ],
+      "blocks": 1407,
+      "top_blocks": [
+        "mangrove_leaves",
+        "birch_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_30",
+      "category": "trees_oak",
+      "name": "trees_oak_30",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_30.litematic",
+      "size": [
+        17,
+        23,
+        19
+      ],
+      "blocks": 1407,
+      "top_blocks": [
+        "cherry_leaves",
+        "pink_concrete_powder",
+        "pink_wool",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_31",
+      "category": "trees_oak",
+      "name": "trees_oak_31",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_31.litematic",
+      "size": [
+        19,
+        22,
+        16
+      ],
+      "blocks": 1290,
+      "top_blocks": [
+        "azalea_leaves",
+        "moss_block",
+        "oak_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_32",
+      "category": "trees_oak",
+      "name": "trees_oak_32",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_32.litematic",
+      "size": [
+        19,
+        22,
+        16
+      ],
+      "blocks": 1290,
+      "top_blocks": [
+        "azalea_leaves",
+        "moss_block",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_33",
+      "category": "trees_oak",
+      "name": "trees_oak_33",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_33.litematic",
+      "size": [
+        19,
+        22,
+        16
+      ],
+      "blocks": 1290,
+      "top_blocks": [
+        "oak_leaves",
+        "jungle_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_34",
+      "category": "trees_oak",
+      "name": "trees_oak_34",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_34.litematic",
+      "size": [
+        19,
+        22,
+        16
+      ],
+      "blocks": 1290,
+      "top_blocks": [
+        "mangrove_leaves",
+        "birch_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_35",
+      "category": "trees_oak",
+      "name": "trees_oak_35",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_35.litematic",
+      "size": [
+        19,
+        22,
+        16
+      ],
+      "blocks": 1290,
+      "top_blocks": [
+        "cherry_leaves",
+        "pink_concrete_powder",
+        "pink_wool",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_36",
+      "category": "trees_oak",
+      "name": "trees_oak_36",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_36.litematic",
+      "size": [
+        18,
+        23,
+        17
+      ],
+      "blocks": 1227,
+      "top_blocks": [
+        "azalea_leaves",
+        "moss_block",
+        "oak_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_37",
+      "category": "trees_oak",
+      "name": "trees_oak_37",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_37.litematic",
+      "size": [
+        18,
+        23,
+        17
+      ],
+      "blocks": 1227,
+      "top_blocks": [
+        "azalea_leaves",
+        "moss_block",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_38",
+      "category": "trees_oak",
+      "name": "trees_oak_38",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_38.litematic",
+      "size": [
+        18,
+        23,
+        17
+      ],
+      "blocks": 1227,
+      "top_blocks": [
+        "jungle_leaves",
+        "oak_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_39",
+      "category": "trees_oak",
+      "name": "trees_oak_39",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_39.litematic",
+      "size": [
+        18,
+        23,
+        17
+      ],
+      "blocks": 1227,
+      "top_blocks": [
+        "mangrove_leaves",
+        "birch_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_40",
+      "category": "trees_oak",
+      "name": "trees_oak_40",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_40.litematic",
+      "size": [
+        18,
+        23,
+        17
+      ],
+      "blocks": 1227,
+      "top_blocks": [
+        "cherry_leaves",
+        "pink_concrete_powder",
+        "pink_wool",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_41",
+      "category": "trees_oak",
+      "name": "trees_oak_41",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_41.litematic",
+      "size": [
+        16,
+        26,
+        13
+      ],
+      "blocks": 1179,
+      "top_blocks": [
+        "azalea_leaves",
+        "moss_block",
+        "oak_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_42",
+      "category": "trees_oak",
+      "name": "trees_oak_42",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_42.litematic",
+      "size": [
+        16,
+        26,
+        13
+      ],
+      "blocks": 1179,
+      "top_blocks": [
+        "azalea_leaves",
+        "moss_block",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_43",
+      "category": "trees_oak",
+      "name": "trees_oak_43",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_43.litematic",
+      "size": [
+        16,
+        26,
+        13
+      ],
+      "blocks": 1179,
+      "top_blocks": [
+        "jungle_leaves",
+        "oak_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_44",
+      "category": "trees_oak",
+      "name": "trees_oak_44",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_44.litematic",
+      "size": [
+        16,
+        26,
+        13
+      ],
+      "blocks": 1179,
+      "top_blocks": [
+        "mangrove_leaves",
+        "birch_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_45",
+      "category": "trees_oak",
+      "name": "trees_oak_45",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_45.litematic",
+      "size": [
+        16,
+        26,
+        13
+      ],
+      "blocks": 1179,
+      "top_blocks": [
+        "cherry_leaves",
+        "pink_concrete_powder",
+        "pink_wool",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_46",
+      "category": "trees_oak",
+      "name": "trees_oak_46",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_46.litematic",
+      "size": [
+        17,
+        22,
+        15
+      ],
+      "blocks": 1114,
+      "top_blocks": [
+        "azalea_leaves",
+        "oak_leaves",
+        "moss_block",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_47",
+      "category": "trees_oak",
+      "name": "trees_oak_47",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_47.litematic",
+      "size": [
+        17,
+        22,
+        15
+      ],
+      "blocks": 1114,
+      "top_blocks": [
+        "azalea_leaves",
+        "moss_block",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_48",
+      "category": "trees_oak",
+      "name": "trees_oak_48",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_48.litematic",
+      "size": [
+        17,
+        22,
+        15
+      ],
+      "blocks": 1114,
+      "top_blocks": [
+        "jungle_leaves",
+        "oak_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_49",
+      "category": "trees_oak",
+      "name": "trees_oak_49",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_49.litematic",
+      "size": [
+        17,
+        22,
+        15
+      ],
+      "blocks": 1114,
+      "top_blocks": [
+        "mangrove_leaves",
+        "birch_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_50",
+      "category": "trees_oak",
+      "name": "trees_oak_50",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_50.litematic",
+      "size": [
+        17,
+        22,
+        15
+      ],
+      "blocks": 1114,
+      "top_blocks": [
+        "cherry_leaves",
+        "pink_concrete_powder",
+        "pink_wool",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_51",
+      "category": "trees_oak",
+      "name": "trees_oak_51",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_51.litematic",
+      "size": [
+        12,
+        18,
+        10
+      ],
+      "blocks": 583,
+      "top_blocks": [
+        "azalea_leaves",
+        "oak_leaves",
+        "moss_block",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_52",
+      "category": "trees_oak",
+      "name": "trees_oak_52",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_52.litematic",
+      "size": [
+        12,
+        18,
+        10
+      ],
+      "blocks": 583,
+      "top_blocks": [
+        "azalea_leaves",
+        "moss_block",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_53",
+      "category": "trees_oak",
+      "name": "trees_oak_53",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_53.litematic",
+      "size": [
+        12,
+        18,
+        10
+      ],
+      "blocks": 583,
+      "top_blocks": [
+        "oak_leaves",
+        "jungle_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_54",
+      "category": "trees_oak",
+      "name": "trees_oak_54",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_54.litematic",
+      "size": [
+        12,
+        18,
+        10
+      ],
+      "blocks": 583,
+      "top_blocks": [
+        "mangrove_leaves",
+        "birch_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_55",
+      "category": "trees_oak",
+      "name": "trees_oak_55",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_55.litematic",
+      "size": [
+        12,
+        18,
+        10
+      ],
+      "blocks": 583,
+      "top_blocks": [
+        "cherry_leaves",
+        "pink_concrete_powder",
+        "pink_wool",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_56",
+      "category": "trees_oak",
+      "name": "trees_oak_56",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_56.litematic",
+      "size": [
+        13,
+        17,
+        12
+      ],
+      "blocks": 573,
+      "top_blocks": [
+        "azalea_leaves",
+        "moss_block",
+        "oak_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_57",
+      "category": "trees_oak",
+      "name": "trees_oak_57",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_57.litematic",
+      "size": [
+        13,
+        17,
+        12
+      ],
+      "blocks": 573,
+      "top_blocks": [
+        "azalea_leaves",
+        "moss_block",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_58",
+      "category": "trees_oak",
+      "name": "trees_oak_58",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_58.litematic",
+      "size": [
+        13,
+        17,
+        12
+      ],
+      "blocks": 573,
+      "top_blocks": [
+        "jungle_leaves",
+        "oak_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_59",
+      "category": "trees_oak",
+      "name": "trees_oak_59",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_59.litematic",
+      "size": [
+        13,
+        17,
+        12
+      ],
+      "blocks": 573,
+      "top_blocks": [
+        "mangrove_leaves",
+        "birch_leaves",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_oak/trees_oak_60",
+      "category": "trees_oak",
+      "name": "trees_oak_60",
+      "source": "60_oak_tree_pack.schem",
+      "path": "trees_oak/trees_oak_60.litematic",
+      "size": [
+        13,
+        17,
+        12
+      ],
+      "blocks": 573,
+      "top_blocks": [
+        "cherry_leaves",
+        "pink_concrete_powder",
+        "pink_wool",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_02",
+      "category": "trees_colossal",
+      "name": "trees_colossal_02",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_02.litematic",
+      "size": [
+        55,
+        58,
+        58
+      ],
+      "blocks": 16688,
+      "top_blocks": [
+        "jungle_leaves",
+        "jungle_wood",
+        "white_stained_glass",
+        "netherite_block",
+        "jungle_log"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_03",
+      "category": "trees_colossal",
+      "name": "trees_colossal_03",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_03.litematic",
+      "size": [
+        29,
+        75,
+        86
+      ],
+      "blocks": 12167,
+      "top_blocks": [
+        "oak_leaves",
+        "jungle_leaves",
+        "white_stained_glass",
+        "short_grass",
+        "spruce_slab",
+        "netherite_block"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_04",
+      "category": "trees_colossal",
+      "name": "trees_colossal_04",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_04.litematic",
+      "size": [
+        54,
+        54,
+        54
+      ],
+      "blocks": 10950,
+      "top_blocks": [
+        "cherry_leaves",
+        "pink_wool",
+        "pink_concrete_powder",
+        "sponge",
+        "white_stained_glass",
+        "pink_concrete"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_05",
+      "category": "trees_colossal",
+      "name": "trees_colossal_05",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_05.litematic",
+      "size": [
+        50,
+        41,
+        52
+      ],
+      "blocks": 8032,
+      "top_blocks": [
+        "pink_concrete_powder",
+        "cherry_leaves",
+        "pink_wool",
+        "pink_concrete",
+        "white_stained_glass",
+        "sponge"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_06",
+      "category": "trees_colossal",
+      "name": "trees_colossal_06",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_06.litematic",
+      "size": [
+        53,
+        42,
+        51
+      ],
+      "blocks": 7848,
+      "top_blocks": [
+        "cherry_leaves",
+        "pink_wool",
+        "pink_concrete_powder",
+        "white_stained_glass",
+        "pink_concrete",
+        "sponge"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_07",
+      "category": "trees_colossal",
+      "name": "trees_colossal_07",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_07.litematic",
+      "size": [
+        45,
+        46,
+        38
+      ],
+      "blocks": 6876,
+      "top_blocks": [
+        "jungle_leaves",
+        "jungle_wood",
+        "white_stained_glass",
+        "netherite_block"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_08",
+      "category": "trees_colossal",
+      "name": "trees_colossal_08",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_08.litematic",
+      "size": [
+        43,
+        47,
+        40
+      ],
+      "blocks": 6161,
+      "top_blocks": [
+        "jungle_leaves",
+        "jungle_wood",
+        "white_stained_glass",
+        "oak_leaves",
+        "netherite_block"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_09",
+      "category": "trees_colossal",
+      "name": "trees_colossal_09",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_09.litematic",
+      "size": [
+        36,
+        43,
+        41
+      ],
+      "blocks": 5176,
+      "top_blocks": [
+        "birch_leaves",
+        "oak_leaves",
+        "white_stained_glass",
+        "mangrove_wood",
+        "netherite_block"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_10",
+      "category": "trees_colossal",
+      "name": "trees_colossal_10",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_10.litematic",
+      "size": [
+        43,
+        36,
+        41
+      ],
+      "blocks": 4915,
+      "top_blocks": [
+        "birch_leaves",
+        "oak_leaves",
+        "white_stained_glass",
+        "mangrove_wood",
+        "netherite_block"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_11",
+      "category": "trees_colossal",
+      "name": "trees_colossal_11",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_11.litematic",
+      "size": [
+        33,
+        38,
+        33
+      ],
+      "blocks": 3936,
+      "top_blocks": [
+        "jungle_leaves",
+        "white_stained_glass",
+        "jungle_wood",
+        "netherite_block"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_12",
+      "category": "trees_colossal",
+      "name": "trees_colossal_12",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_12.litematic",
+      "size": [
+        26,
+        77,
+        26
+      ],
+      "blocks": 3692,
+      "top_blocks": [
+        "snow_block",
+        "white_stained_glass",
+        "spruce_leaves",
+        "snow",
+        "dark_oak_slab",
+        "dark_oak_trapdoor"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_13",
+      "category": "trees_colossal",
+      "name": "trees_colossal_13",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_13.litematic",
+      "size": [
+        40,
+        32,
+        37
+      ],
+      "blocks": 3683,
+      "top_blocks": [
+        "oak_leaves",
+        "birch_leaves",
+        "white_stained_glass",
+        "mangrove_wood",
+        "netherite_block"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_14",
+      "category": "trees_colossal",
+      "name": "trees_colossal_14",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_14.litematic",
+      "size": [
+        26,
+        68,
+        26
+      ],
+      "blocks": 3591,
+      "top_blocks": [
+        "oak_leaves",
+        "birch_leaves",
+        "white_stained_glass",
+        "spruce_slab",
+        "large_fern",
+        "netherite_block"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_15",
+      "category": "trees_colossal",
+      "name": "trees_colossal_15",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_15.litematic",
+      "size": [
+        35,
+        27,
+        33
+      ],
+      "blocks": 3387,
+      "top_blocks": [
+        "white_stained_glass",
+        "cherry_leaves",
+        "pink_wool",
+        "pink_concrete_powder",
+        "pink_concrete",
+        "sponge"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_16",
+      "category": "trees_colossal",
+      "name": "trees_colossal_16",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_16.litematic",
+      "size": [
+        26,
+        85,
+        26
+      ],
+      "blocks": 3105,
+      "top_blocks": [
+        "birch_leaves",
+        "white_stained_glass",
+        "oak_leaves",
+        "birch_wood",
+        "netherite_block"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_17",
+      "category": "trees_colossal",
+      "name": "trees_colossal_17",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_17.litematic",
+      "size": [
+        37,
+        24,
+        38
+      ],
+      "blocks": 3054,
+      "top_blocks": [
+        "white_stained_glass",
+        "oak_leaves",
+        "birch_leaves",
+        "mangrove_wood",
+        "netherite_block"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_18",
+      "category": "trees_colossal",
+      "name": "trees_colossal_18",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_18.litematic",
+      "size": [
+        26,
+        57,
+        26
+      ],
+      "blocks": 2935,
+      "top_blocks": [
+        "birch_leaves",
+        "oak_leaves",
+        "white_stained_glass",
+        "large_fern",
+        "spruce_slab",
+        "netherite_block"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_19",
+      "category": "trees_colossal",
+      "name": "trees_colossal_19",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_19.litematic",
+      "size": [
+        26,
+        53,
+        26
+      ],
+      "blocks": 2694,
+      "top_blocks": [
+        "oak_leaves",
+        "birch_leaves",
+        "white_stained_glass",
+        "large_fern",
+        "spruce_slab",
+        "netherite_block"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_20",
+      "category": "trees_colossal",
+      "name": "trees_colossal_20",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_20.litematic",
+      "size": [
+        26,
+        65,
+        26
+      ],
+      "blocks": 2545,
+      "top_blocks": [
+        "birch_leaves",
+        "white_stained_glass",
+        "oak_leaves",
+        "birch_wood",
+        "netherite_block"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_21",
+      "category": "trees_colossal",
+      "name": "trees_colossal_21",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_21.litematic",
+      "size": [
+        37,
+        55,
+        38
+      ],
+      "blocks": 2397,
+      "top_blocks": [
+        "dark_oak_wood",
+        "white_stained_glass",
+        "dark_oak_fence",
+        "netherite_block"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_22",
+      "category": "trees_colossal",
+      "name": "trees_colossal_22",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_22.litematic",
+      "size": [
+        26,
+        65,
+        26
+      ],
+      "blocks": 2107,
+      "top_blocks": [
+        "white_stained_glass",
+        "snow_block",
+        "snow",
+        "spruce_leaves",
+        "dark_oak_slab",
+        "netherite_block"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_23",
+      "category": "trees_colossal",
+      "name": "trees_colossal_23",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_23.litematic",
+      "size": [
+        26,
+        41,
+        26
+      ],
+      "blocks": 1986,
+      "top_blocks": [
+        "white_stained_glass",
+        "oak_leaves",
+        "birch_leaves",
+        "large_fern",
+        "netherite_block",
+        "spruce_slab"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_24",
+      "category": "trees_colossal",
+      "name": "trees_colossal_24",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_24.litematic",
+      "size": [
+        26,
+        47,
+        26
+      ],
+      "blocks": 1892,
+      "top_blocks": [
+        "white_stained_glass",
+        "jungle_leaves",
+        "oak_leaves",
+        "short_grass",
+        "netherite_block",
+        "spruce_slab"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_25",
+      "category": "trees_colossal",
+      "name": "trees_colossal_25",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_25.litematic",
+      "size": [
+        33,
+        49,
+        34
+      ],
+      "blocks": 1834,
+      "top_blocks": [
+        "dark_oak_wood",
+        "white_stained_glass",
+        "dark_oak_fence",
+        "netherite_block"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_26",
+      "category": "trees_colossal",
+      "name": "trees_colossal_26",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_26.litematic",
+      "size": [
+        34,
+        39,
+        37
+      ],
+      "blocks": 1816,
+      "top_blocks": [
+        "dark_oak_wood",
+        "white_stained_glass",
+        "dark_oak_fence",
+        "netherite_block"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_27",
+      "category": "trees_colossal",
+      "name": "trees_colossal_27",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_27.litematic",
+      "size": [
+        26,
+        55,
+        26
+      ],
+      "blocks": 1808,
+      "top_blocks": [
+        "white_stained_glass",
+        "snow_block",
+        "snow",
+        "spruce_leaves",
+        "dark_oak_slab",
+        "netherite_block"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_28",
+      "category": "trees_colossal",
+      "name": "trees_colossal_28",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_28.litematic",
+      "size": [
+        26,
+        61,
+        26
+      ],
+      "blocks": 1794,
+      "top_blocks": [
+        "spruce_leaves",
+        "white_stained_glass",
+        "netherite_block",
+        "nether_brick_wall",
+        "dark_oak_fence_gate",
+        "nether_bricks"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_29",
+      "category": "trees_colossal",
+      "name": "trees_colossal_29",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_29.litematic",
+      "size": [
+        26,
+        53,
+        26
+      ],
+      "blocks": 1692,
+      "top_blocks": [
+        "birch_leaves",
+        "white_stained_glass",
+        "oak_leaves",
+        "birch_wood",
+        "netherite_block"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_30",
+      "category": "trees_colossal",
+      "name": "trees_colossal_30",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_30.litematic",
+      "size": [
+        29,
+        34,
+        26
+      ],
+      "blocks": 1508,
+      "top_blocks": [
+        "dark_oak_wood",
+        "white_stained_glass",
+        "netherite_block",
+        "dark_oak_fence"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_31",
+      "category": "trees_colossal",
+      "name": "trees_colossal_31",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_31.litematic",
+      "size": [
+        26,
+        55,
+        26
+      ],
+      "blocks": 1466,
+      "top_blocks": [
+        "spruce_leaves",
+        "white_stained_glass",
+        "netherite_block",
+        "dark_oak_fence_gate",
+        "nether_brick_wall",
+        "nether_bricks"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_32",
+      "category": "trees_colossal",
+      "name": "trees_colossal_32",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_32.litematic",
+      "size": [
+        26,
+        38,
+        26
+      ],
+      "blocks": 1420,
+      "top_blocks": [
+        "white_stained_glass",
+        "birch_leaves",
+        "oak_leaves",
+        "netherite_block",
+        "birch_wood"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_33",
+      "category": "trees_colossal",
+      "name": "trees_colossal_33",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_33.litematic",
+      "size": [
+        26,
+        33,
+        26
+      ],
+      "blocks": 1366,
+      "top_blocks": [
+        "white_stained_glass",
+        "snow_block",
+        "snow",
+        "netherite_block",
+        "dark_oak_slab",
+        "spruce_leaves"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_34",
+      "category": "trees_colossal",
+      "name": "trees_colossal_34",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_34.litematic",
+      "size": [
+        26,
+        45,
+        26
+      ],
+      "blocks": 1355,
+      "top_blocks": [
+        "white_stained_glass",
+        "jungle_leaves",
+        "spruce_planks",
+        "netherite_block"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_35",
+      "category": "trees_colossal",
+      "name": "trees_colossal_35",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_35.litematic",
+      "size": [
+        26,
+        50,
+        26
+      ],
+      "blocks": 1345,
+      "top_blocks": [
+        "white_stained_glass",
+        "spruce_leaves",
+        "netherite_block",
+        "dark_oak_fence_gate",
+        "nether_bricks",
+        "nether_brick_wall"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_36",
+      "category": "trees_colossal",
+      "name": "trees_colossal_36",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_36.litematic",
+      "size": [
+        26,
+        28,
+        26
+      ],
+      "blocks": 1247,
+      "top_blocks": [
+        "white_stained_glass",
+        "jungle_leaves",
+        "netherite_block",
+        "spruce_planks"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_37",
+      "category": "trees_colossal",
+      "name": "trees_colossal_37",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_37.litematic",
+      "size": [
+        26,
+        39,
+        26
+      ],
+      "blocks": 1216,
+      "top_blocks": [
+        "white_stained_glass",
+        "spruce_leaves",
+        "netherite_block",
+        "nether_brick_wall",
+        "dark_oak_fence_gate",
+        "nether_bricks"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_38",
+      "category": "trees_colossal",
+      "name": "trees_colossal_38",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_38.litematic",
+      "size": [
+        27,
+        41,
+        26
+      ],
+      "blocks": 1198,
+      "top_blocks": [
+        "white_stained_glass",
+        "jungle_leaves",
+        "spruce_planks",
+        "netherite_block"
+      ]
+    },
+    {
+      "id": "trees_colossal/trees_colossal_39",
+      "category": "trees_colossal",
+      "name": "trees_colossal_39",
+      "source": "[SCHEMATIC] 40AssortedTreesPack.schem",
+      "path": "trees_colossal/trees_colossal_39.litematic",
+      "size": [
+        26,
+        33,
+        26
+      ],
+      "blocks": 1162,
+      "top_blocks": [
+        "white_stained_glass",
+        "jungle_leaves",
+        "spruce_planks",
+        "netherite_block"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_01",
+      "category": "trees_mixed",
+      "name": "trees_mixed_01",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_01.litematic",
+      "size": [
+        28,
+        32,
+        27
+      ],
+      "blocks": 3252,
+      "top_blocks": [
+        "oak_leaves",
+        "short_grass",
+        "oak_wood",
+        "stripped_spruce_wood",
+        "spruce_planks",
+        "spruce_slab"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_02",
+      "category": "trees_mixed",
+      "name": "trees_mixed_02",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_02.litematic",
+      "size": [
+        18,
+        46,
+        21
+      ],
+      "blocks": 2579,
+      "top_blocks": [
+        "birch_leaves",
+        "fern",
+        "mangrove_leaves",
+        "jungle_leaves",
+        "birch_wood",
+        "diorite"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_03",
+      "category": "trees_mixed",
+      "name": "trees_mixed_03",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_03.litematic",
+      "size": [
+        22,
+        27,
+        27
+      ],
+      "blocks": 2203,
+      "top_blocks": [
+        "oak_leaves",
+        "short_grass",
+        "dark_oak_leaves",
+        "oak_wood",
+        "stripped_spruce_wood",
+        "spruce_planks"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_04",
+      "category": "trees_mixed",
+      "name": "trees_mixed_04",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_04.litematic",
+      "size": [
+        20,
+        62,
+        22
+      ],
+      "blocks": 1142,
+      "top_blocks": [
+        "spruce_leaves",
+        "mangrove_leaves",
+        "stripped_spruce_wood",
+        "fern",
+        "oak_wood",
+        "spruce_slab"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_05",
+      "category": "trees_mixed",
+      "name": "trees_mixed_05",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_05.litematic",
+      "size": [
+        14,
+        58,
+        15
+      ],
+      "blocks": 509,
+      "top_blocks": [
+        "spruce_leaves",
+        "oak_wood",
+        "mangrove_leaves",
+        "stripped_spruce_wood",
+        "fern",
+        "spruce_fence"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_06",
+      "category": "trees_mixed",
+      "name": "trees_mixed_06",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_06.litematic",
+      "size": [
+        13,
+        20,
+        11
+      ],
+      "blocks": 509,
+      "top_blocks": [
+        "short_grass",
+        "spruce_leaves",
+        "dark_oak_leaves",
+        "dark_oak_wood",
+        "fern",
+        "jungle_leaves"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_07",
+      "category": "trees_mixed",
+      "name": "trees_mixed_07",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_07.litematic",
+      "size": [
+        13,
+        20,
+        11
+      ],
+      "blocks": 509,
+      "top_blocks": [
+        "jungle_leaves",
+        "short_grass",
+        "oak_leaves",
+        "fern",
+        "jungle_wood",
+        "mangrove_wood"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_08",
+      "category": "trees_mixed",
+      "name": "trees_mixed_08",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_08.litematic",
+      "size": [
+        12,
+        38,
+        13
+      ],
+      "blocks": 491,
+      "top_blocks": [
+        "spruce_leaves",
+        "mangrove_leaves",
+        "fern",
+        "stripped_spruce_wood",
+        "short_grass",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_09",
+      "category": "trees_mixed",
+      "name": "trees_mixed_09",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_09.litematic",
+      "size": [
+        12,
+        14,
+        11
+      ],
+      "blocks": 410,
+      "top_blocks": [
+        "oak_leaves",
+        "short_grass",
+        "jungle_leaves",
+        "fern",
+        "oak_wood",
+        "stripped_spruce_wood"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_10",
+      "category": "trees_mixed",
+      "name": "trees_mixed_10",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_10.litematic",
+      "size": [
+        12,
+        14,
+        11
+      ],
+      "blocks": 410,
+      "top_blocks": [
+        "short_grass",
+        "spruce_leaves",
+        "dark_oak_leaves",
+        "jungle_leaves",
+        "fern",
+        "spruce_wood"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_11",
+      "category": "trees_mixed",
+      "name": "trees_mixed_11",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_11.litematic",
+      "size": [
+        12,
+        14,
+        11
+      ],
+      "blocks": 410,
+      "top_blocks": [
+        "short_grass",
+        "jungle_leaves",
+        "oak_leaves",
+        "fern",
+        "jungle_wood",
+        "mangrove_wood"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_12",
+      "category": "trees_mixed",
+      "name": "trees_mixed_12",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_12.litematic",
+      "size": [
+        13,
+        14,
+        12
+      ],
+      "blocks": 409,
+      "top_blocks": [
+        "short_grass",
+        "spruce_leaves",
+        "dark_oak_leaves",
+        "jungle_leaves",
+        "fern",
+        "spruce_wood"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_13",
+      "category": "trees_mixed",
+      "name": "trees_mixed_13",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_13.litematic",
+      "size": [
+        13,
+        14,
+        12
+      ],
+      "blocks": 409,
+      "top_blocks": [
+        "short_grass",
+        "jungle_leaves",
+        "oak_leaves",
+        "fern",
+        "jungle_wood",
+        "mangrove_wood"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_14",
+      "category": "trees_mixed",
+      "name": "trees_mixed_14",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_14.litematic",
+      "size": [
+        13,
+        33,
+        12
+      ],
+      "blocks": 365,
+      "top_blocks": [
+        "spruce_leaves",
+        "mangrove_leaves",
+        "stripped_spruce_wood",
+        "spruce_slab",
+        "oak_wood",
+        "spruce_fence"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_15",
+      "category": "trees_mixed",
+      "name": "trees_mixed_15",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_15.litematic",
+      "size": [
+        10,
+        31,
+        12
+      ],
+      "blocks": 316,
+      "top_blocks": [
+        "spruce_leaves",
+        "fern",
+        "stripped_dark_oak_wood",
+        "dark_oak_slab",
+        "dark_oak_fence",
+        "spruce_wood"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_16",
+      "category": "trees_mixed",
+      "name": "trees_mixed_16",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_16.litematic",
+      "size": [
+        10,
+        28,
+        12
+      ],
+      "blocks": 298,
+      "top_blocks": [
+        "spruce_leaves",
+        "fern",
+        "short_grass",
+        "dark_oak_slab",
+        "stripped_dark_oak_wood",
+        "dark_oak_fence"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_17",
+      "category": "trees_mixed",
+      "name": "trees_mixed_17",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_17.litematic",
+      "size": [
+        10,
+        43,
+        9
+      ],
+      "blocks": 288,
+      "top_blocks": [
+        "spruce_leaves",
+        "stripped_dark_oak_wood",
+        "spruce_wood",
+        "dark_oak_fence",
+        "dark_oak_stairs",
+        "dark_oak_slab"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_18",
+      "category": "trees_mixed",
+      "name": "trees_mixed_18",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_18.litematic",
+      "size": [
+        10,
+        12,
+        10
+      ],
+      "blocks": 266,
+      "top_blocks": [
+        "short_grass",
+        "oak_leaves",
+        "jungle_leaves",
+        "fern",
+        "oak_wood",
+        "stripped_spruce_wood"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_19",
+      "category": "trees_mixed",
+      "name": "trees_mixed_19",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_19.litematic",
+      "size": [
+        10,
+        12,
+        10
+      ],
+      "blocks": 266,
+      "top_blocks": [
+        "short_grass",
+        "dark_oak_leaves",
+        "spruce_leaves",
+        "jungle_leaves",
+        "fern",
+        "dark_oak_wood"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_20",
+      "category": "trees_mixed",
+      "name": "trees_mixed_20",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_20.litematic",
+      "size": [
+        10,
+        12,
+        10
+      ],
+      "blocks": 266,
+      "top_blocks": [
+        "short_grass",
+        "oak_leaves",
+        "jungle_leaves",
+        "fern",
+        "mangrove_wood",
+        "jungle_wood"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_21",
+      "category": "trees_mixed",
+      "name": "trees_mixed_21",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_21.litematic",
+      "size": [
+        9,
+        23,
+        12
+      ],
+      "blocks": 260,
+      "top_blocks": [
+        "spruce_leaves",
+        "mangrove_leaves",
+        "short_grass",
+        "spruce_slab",
+        "fern",
+        "stripped_spruce_wood"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_22",
+      "category": "trees_mixed",
+      "name": "trees_mixed_22",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_22.litematic",
+      "size": [
+        8,
+        28,
+        8
+      ],
+      "blocks": 254,
+      "top_blocks": [
+        "spruce_leaves",
+        "mangrove_leaves",
+        "oak_wood",
+        "short_grass",
+        "stripped_spruce_wood",
+        "spruce_fence"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_23",
+      "category": "trees_mixed",
+      "name": "trees_mixed_23",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_23.litematic",
+      "size": [
+        10,
+        13,
+        10
+      ],
+      "blocks": 241,
+      "top_blocks": [
+        "short_grass",
+        "dark_oak_leaves",
+        "spruce_leaves",
+        "fern",
+        "jungle_leaves",
+        "dark_oak_wood"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_24",
+      "category": "trees_mixed",
+      "name": "trees_mixed_24",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_24.litematic",
+      "size": [
+        10,
+        13,
+        10
+      ],
+      "blocks": 241,
+      "top_blocks": [
+        "short_grass",
+        "jungle_leaves",
+        "oak_leaves",
+        "fern",
+        "jungle_wood",
+        "mangrove_wood"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_25",
+      "category": "trees_mixed",
+      "name": "trees_mixed_25",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_25.litematic",
+      "size": [
+        8,
+        26,
+        8
+      ],
+      "blocks": 202,
+      "top_blocks": [
+        "spruce_leaves",
+        "mangrove_leaves",
+        "oak_wood",
+        "stripped_spruce_wood",
+        "spruce_fence",
+        "short_grass"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_26",
+      "category": "trees_mixed",
+      "name": "trees_mixed_26",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_26.litematic",
+      "size": [
+        9,
+        12,
+        8
+      ],
+      "blocks": 199,
+      "top_blocks": [
+        "short_grass",
+        "spruce_leaves",
+        "dark_oak_leaves",
+        "jungle_leaves",
+        "fern",
+        "dark_oak_wood"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_27",
+      "category": "trees_mixed",
+      "name": "trees_mixed_27",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_27.litematic",
+      "size": [
+        9,
+        12,
+        8
+      ],
+      "blocks": 199,
+      "top_blocks": [
+        "jungle_leaves",
+        "oak_leaves",
+        "short_grass",
+        "fern",
+        "jungle_wood",
+        "mangrove_wood"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_28",
+      "category": "trees_mixed",
+      "name": "trees_mixed_28",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_28.litematic",
+      "size": [
+        10,
+        25,
+        10
+      ],
+      "blocks": 198,
+      "top_blocks": [
+        "spruce_leaves",
+        "stripped_dark_oak_wood",
+        "spruce_wood",
+        "dark_oak_fence",
+        "dark_oak_slab",
+        "dark_oak_stairs"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_29",
+      "category": "trees_mixed",
+      "name": "trees_mixed_29",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_29.litematic",
+      "size": [
+        10,
+        11,
+        6
+      ],
+      "blocks": 187,
+      "top_blocks": [
+        "oak_leaves",
+        "short_grass",
+        "fern",
+        "jungle_leaves",
+        "oak_wood",
+        "stripped_spruce_wood"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_30",
+      "category": "trees_mixed",
+      "name": "trees_mixed_30",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_30.litematic",
+      "size": [
+        10,
+        11,
+        6
+      ],
+      "blocks": 187,
+      "top_blocks": [
+        "short_grass",
+        "jungle_leaves",
+        "fern",
+        "birch_leaves",
+        "birch_wood",
+        "spruce_leaves"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_31",
+      "category": "trees_mixed",
+      "name": "trees_mixed_31",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_31.litematic",
+      "size": [
+        10,
+        23,
+        10
+      ],
+      "blocks": 184,
+      "top_blocks": [
+        "spruce_leaves",
+        "spruce_wood",
+        "stripped_dark_oak_wood",
+        "dark_oak_fence",
+        "dark_oak_slab",
+        "dark_oak_stairs"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_32",
+      "category": "trees_mixed",
+      "name": "trees_mixed_32",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_32.litematic",
+      "size": [
+        9,
+        21,
+        10
+      ],
+      "blocks": 179,
+      "top_blocks": [
+        "spruce_leaves",
+        "dark_oak_slab",
+        "short_grass",
+        "fern",
+        "dark_oak_fence",
+        "stripped_dark_oak_wood"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_33",
+      "category": "trees_mixed",
+      "name": "trees_mixed_33",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_33.litematic",
+      "size": [
+        11,
+        35,
+        9
+      ],
+      "blocks": 163,
+      "top_blocks": [
+        "spruce_leaves",
+        "spruce_wood",
+        "dark_oak_fence",
+        "stripped_dark_oak_wood",
+        "dark_oak_stairs",
+        "dark_oak_slab"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_34",
+      "category": "trees_mixed",
+      "name": "trees_mixed_34",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_34.litematic",
+      "size": [
+        8,
+        23,
+        7
+      ],
+      "blocks": 152,
+      "top_blocks": [
+        "spruce_leaves",
+        "spruce_wood",
+        "dark_oak_fence",
+        "stripped_dark_oak_wood",
+        "dark_oak_slab"
+      ]
+    },
+    {
+      "id": "trees_mixed/trees_mixed_35",
+      "category": "trees_mixed",
+      "name": "trees_mixed_35",
+      "source": "treepack.schem",
+      "path": "trees_mixed/trees_mixed_35.litematic",
+      "size": [
+        9,
+        18,
+        9
+      ],
+      "blocks": 148,
+      "top_blocks": [
+        "spruce_leaves",
+        "fern",
+        "dark_oak_slab",
+        "short_grass",
+        "spruce_wood",
+        "dark_oak_fence"
+      ]
+    },
+    {
+      "id": "houses/house_01",
+      "category": "houses",
+      "name": "house_01",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_01.litematic",
+      "size": [
+        25,
+        26,
+        51
+      ],
+      "blocks": 9053,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "lime_terracotta",
+        "bricks",
+        "spruce_stairs",
+        "jungle_stairs",
+        "stripped_spruce_wood"
+      ]
+    },
+    {
+      "id": "houses/house_02",
+      "category": "houses",
+      "name": "house_02",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_02.litematic",
+      "size": [
+        25,
+        26,
+        51
+      ],
+      "blocks": 9021,
+      "top_blocks": [
+        "diorite",
+        "brown_mushroom_block",
+        "dark_prismarine",
+        "hay_block",
+        "spruce_stairs",
+        "spruce_slab"
+      ]
+    },
+    {
+      "id": "houses/house_03",
+      "category": "houses",
+      "name": "house_03",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_03.litematic",
+      "size": [
+        25,
+        26,
+        25
+      ],
+      "blocks": 4814,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "soul_sand",
+        "spruce_stairs",
+        "nether_wart",
+        "spruce_slab",
+        "stripped_spruce_wood"
+      ]
+    },
+    {
+      "id": "houses/house_04",
+      "category": "houses",
+      "name": "house_04",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_04.litematic",
+      "size": [
+        23,
+        26,
+        24
+      ],
+      "blocks": 4455,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "orange_wool",
+        "acacia_stairs",
+        "stripped_spruce_wood",
+        "smooth_red_sandstone_slab",
+        "acacia_slab"
+      ]
+    },
+    {
+      "id": "houses/house_05",
+      "category": "houses",
+      "name": "house_05",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_05.litematic",
+      "size": [
+        23,
+        26,
+        24
+      ],
+      "blocks": 4356,
+      "top_blocks": [
+        "stone",
+        "coarse_dirt",
+        "cobblestone",
+        "andesite",
+        "spruce_stairs",
+        "stripped_spruce_wood"
+      ]
+    },
+    {
+      "id": "houses/house_06",
+      "category": "houses",
+      "name": "house_06",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_06.litematic",
+      "size": [
+        23,
+        26,
+        24
+      ],
+      "blocks": 4303,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "cyan_wool",
+        "spruce_stairs",
+        "stripped_spruce_wood",
+        "spruce_slab",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "houses/house_07",
+      "category": "houses",
+      "name": "house_07",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_07.litematic",
+      "size": [
+        24,
+        20,
+        24
+      ],
+      "blocks": 4253,
+      "top_blocks": [
+        "stone",
+        "coarse_dirt",
+        "andesite",
+        "spruce_stairs",
+        "cobblestone",
+        "spruce_slab"
+      ]
+    },
+    {
+      "id": "houses/house_08",
+      "category": "houses",
+      "name": "house_08",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_08.litematic",
+      "size": [
+        24,
+        20,
+        24
+      ],
+      "blocks": 4207,
+      "top_blocks": [
+        "oak_planks",
+        "brown_concrete_powder",
+        "dark_oak_stairs",
+        "dark_oak_slab",
+        "oak_wood",
+        "dark_oak_planks"
+      ]
+    },
+    {
+      "id": "houses/house_09",
+      "category": "houses",
+      "name": "house_09",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_09.litematic",
+      "size": [
+        20,
+        23,
+        26
+      ],
+      "blocks": 4004,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "orange_wool",
+        "acacia_stairs",
+        "acacia_slab",
+        "stripped_spruce_wood",
+        "smooth_red_sandstone_slab"
+      ]
+    },
+    {
+      "id": "houses/house_10",
+      "category": "houses",
+      "name": "house_10",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_10.litematic",
+      "size": [
+        20,
+        23,
+        26
+      ],
+      "blocks": 3913,
+      "top_blocks": [
+        "stone",
+        "coarse_dirt",
+        "spruce_stairs",
+        "cobblestone",
+        "andesite",
+        "spruce_slab"
+      ]
+    },
+    {
+      "id": "houses/house_11",
+      "category": "houses",
+      "name": "house_11",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_11.litematic",
+      "size": [
+        20,
+        23,
+        26
+      ],
+      "blocks": 3864,
+      "top_blocks": [
+        "oak_planks",
+        "brown_concrete_powder",
+        "dark_oak_stairs",
+        "dark_oak_slab",
+        "stripped_spruce_wood",
+        "brown_stained_glass_pane"
+      ]
+    },
+    {
+      "id": "houses/house_12",
+      "category": "houses",
+      "name": "house_12",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_12.litematic",
+      "size": [
+        26,
+        18,
+        23
+      ],
+      "blocks": 3828,
+      "top_blocks": [
+        "diorite",
+        "dark_prismarine",
+        "spruce_stairs",
+        "spruce_slab",
+        "stone_bricks",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "houses/house_13",
+      "category": "houses",
+      "name": "house_13",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_13.litematic",
+      "size": [
+        26,
+        18,
+        23
+      ],
+      "blocks": 3791,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "red_wool",
+        "spruce_stairs",
+        "red_terracotta",
+        "spruce_slab",
+        "smooth_stone"
+      ]
+    },
+    {
+      "id": "houses/house_14",
+      "category": "houses",
+      "name": "house_14",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_14.litematic",
+      "size": [
+        21,
+        19,
+        22
+      ],
+      "blocks": 3742,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "hay_block",
+        "spruce_stairs",
+        "spruce_slab",
+        "stone",
+        "stripped_spruce_wood"
+      ]
+    },
+    {
+      "id": "houses/house_15",
+      "category": "houses",
+      "name": "house_15",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_15.litematic",
+      "size": [
+        21,
+        19,
+        22
+      ],
+      "blocks": 3713,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "cyan_wool",
+        "spruce_stairs",
+        "spruce_slab",
+        "stone",
+        "stripped_spruce_wood"
+      ]
+    },
+    {
+      "id": "houses/house_16",
+      "category": "houses",
+      "name": "house_16",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_16.litematic",
+      "size": [
+        24,
+        17,
+        21
+      ],
+      "blocks": 3597,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "soul_sand",
+        "spruce_slab",
+        "spruce_stairs",
+        "nether_wart",
+        "stone"
+      ]
+    },
+    {
+      "id": "houses/house_17",
+      "category": "houses",
+      "name": "house_17",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_17.litematic",
+      "size": [
+        22,
+        20,
+        24
+      ],
+      "blocks": 3543,
+      "top_blocks": [
+        "stone",
+        "coarse_dirt",
+        "andesite",
+        "cobblestone",
+        "spruce_stairs",
+        "spruce_slab"
+      ]
+    },
+    {
+      "id": "houses/house_18",
+      "category": "houses",
+      "name": "house_18",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_18.litematic",
+      "size": [
+        22,
+        20,
+        24
+      ],
+      "blocks": 3511,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "bricks",
+        "spruce_stairs",
+        "spruce_slab",
+        "stripped_spruce_wood",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "houses/house_19",
+      "category": "houses",
+      "name": "house_19",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_19.litematic",
+      "size": [
+        24,
+        17,
+        21
+      ],
+      "blocks": 3486,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "hay_block",
+        "spruce_slab",
+        "spruce_stairs",
+        "stone",
+        "stripped_spruce_wood"
+      ]
+    },
+    {
+      "id": "houses/house_20",
+      "category": "houses",
+      "name": "house_20",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_20.litematic",
+      "size": [
+        24,
+        17,
+        21
+      ],
+      "blocks": 3448,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "red_wool",
+        "spruce_slab",
+        "spruce_stairs",
+        "smooth_stone",
+        "red_terracotta"
+      ]
+    },
+    {
+      "id": "houses/house_21",
+      "category": "houses",
+      "name": "house_21",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_21.litematic",
+      "size": [
+        20,
+        21,
+        21
+      ],
+      "blocks": 3376,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "lime_terracotta",
+        "jungle_stairs",
+        "short_grass",
+        "stone",
+        "jungle_slab"
+      ]
+    },
+    {
+      "id": "houses/house_22",
+      "category": "houses",
+      "name": "house_22",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_22.litematic",
+      "size": [
+        22,
+        24,
+        22
+      ],
+      "blocks": 3330,
+      "top_blocks": [
+        "oak_planks",
+        "brown_concrete_powder",
+        "dark_oak_stairs",
+        "stripped_spruce_wood",
+        "dark_oak_slab",
+        "dark_oak_fence"
+      ]
+    },
+    {
+      "id": "houses/house_23",
+      "category": "houses",
+      "name": "house_23",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_23.litematic",
+      "size": [
+        20,
+        21,
+        21
+      ],
+      "blocks": 3308,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "hay_block",
+        "spruce_stairs",
+        "stone",
+        "spruce_slab",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "houses/house_24",
+      "category": "houses",
+      "name": "house_24",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_24.litematic",
+      "size": [
+        20,
+        21,
+        21
+      ],
+      "blocks": 3275,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "bricks",
+        "spruce_stairs",
+        "stone",
+        "spruce_slab",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "houses/house_25",
+      "category": "houses",
+      "name": "house_25",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_25.litematic",
+      "size": [
+        18,
+        30,
+        21
+      ],
+      "blocks": 3200,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "lime_terracotta",
+        "jungle_stairs",
+        "jungle_slab",
+        "stone",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "houses/house_26",
+      "category": "houses",
+      "name": "house_26",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_26.litematic",
+      "size": [
+        18,
+        30,
+        21
+      ],
+      "blocks": 3153,
+      "top_blocks": [
+        "coarse_dirt",
+        "stone",
+        "spruce_stairs",
+        "cobblestone",
+        "andesite",
+        "spruce_slab"
+      ]
+    },
+    {
+      "id": "houses/house_27",
+      "category": "houses",
+      "name": "house_27",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_27.litematic",
+      "size": [
+        23,
+        19,
+        23
+      ],
+      "blocks": 3130,
+      "top_blocks": [
+        "diorite",
+        "dark_prismarine",
+        "spruce_stairs",
+        "spruce_slab",
+        "stone_bricks",
+        "stripped_spruce_wood"
+      ]
+    },
+    {
+      "id": "houses/house_28",
+      "category": "houses",
+      "name": "house_28",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_28.litematic",
+      "size": [
+        18,
+        30,
+        21
+      ],
+      "blocks": 3123,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "cyan_wool",
+        "spruce_stairs",
+        "spruce_slab",
+        "stone",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "houses/house_29",
+      "category": "houses",
+      "name": "house_29",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_29.litematic",
+      "size": [
+        22,
+        21,
+        21
+      ],
+      "blocks": 3015,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "soul_sand",
+        "spruce_stairs",
+        "spruce_slab",
+        "nether_wart",
+        "stone"
+      ]
+    },
+    {
+      "id": "houses/house_30",
+      "category": "houses",
+      "name": "house_30",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_30.litematic",
+      "size": [
+        19,
+        24,
+        23
+      ],
+      "blocks": 2955,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "lime_terracotta",
+        "stone_bricks",
+        "jungle_stairs",
+        "stone",
+        "jungle_slab"
+      ]
+    },
+    {
+      "id": "houses/house_31",
+      "category": "houses",
+      "name": "house_31",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_31.litematic",
+      "size": [
+        24,
+        16,
+        24
+      ],
+      "blocks": 2922,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "orange_wool",
+        "acacia_stairs",
+        "acacia_slab",
+        "oak_wood",
+        "stone"
+      ]
+    },
+    {
+      "id": "houses/house_32",
+      "category": "houses",
+      "name": "house_32",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_32.litematic",
+      "size": [
+        22,
+        21,
+        21
+      ],
+      "blocks": 2884,
+      "top_blocks": [
+        "stone",
+        "coarse_dirt",
+        "spruce_stairs",
+        "cobblestone",
+        "spruce_slab",
+        "andesite"
+      ]
+    },
+    {
+      "id": "houses/house_33",
+      "category": "houses",
+      "name": "house_33",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_33.litematic",
+      "size": [
+        19,
+        24,
+        23
+      ],
+      "blocks": 2869,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "bricks",
+        "stone_bricks",
+        "spruce_stairs",
+        "stone",
+        "spruce_slab"
+      ]
+    },
+    {
+      "id": "houses/house_34",
+      "category": "houses",
+      "name": "house_34",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_34.litematic",
+      "size": [
+        22,
+        21,
+        21
+      ],
+      "blocks": 2853,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "red_wool",
+        "spruce_stairs",
+        "spruce_slab",
+        "smooth_stone",
+        "spruce_fence"
+      ]
+    },
+    {
+      "id": "houses/house_35",
+      "category": "houses",
+      "name": "house_35",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_35.litematic",
+      "size": [
+        24,
+        16,
+        24
+      ],
+      "blocks": 2818,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "bricks",
+        "spruce_stairs",
+        "spruce_slab",
+        "oak_wood",
+        "stone"
+      ]
+    },
+    {
+      "id": "houses/house_36",
+      "category": "houses",
+      "name": "house_36",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_36.litematic",
+      "size": [
+        22,
+        15,
+        20
+      ],
+      "blocks": 2735,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "soul_sand",
+        "spruce_stairs",
+        "nether_wart",
+        "spruce_slab",
+        "stone"
+      ]
+    },
+    {
+      "id": "houses/house_37",
+      "category": "houses",
+      "name": "house_37",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_37.litematic",
+      "size": [
+        22,
+        15,
+        20
+      ],
+      "blocks": 2624,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "hay_block",
+        "spruce_stairs",
+        "spruce_slab",
+        "stone",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "houses/house_38",
+      "category": "houses",
+      "name": "house_38",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_38.litematic",
+      "size": [
+        23,
+        14,
+        24
+      ],
+      "blocks": 2595,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "orange_wool",
+        "acacia_stairs",
+        "acacia_slab",
+        "stone",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "houses/house_39",
+      "category": "houses",
+      "name": "house_39",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_39.litematic",
+      "size": [
+        22,
+        15,
+        20
+      ],
+      "blocks": 2584,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "bricks",
+        "spruce_stairs",
+        "spruce_slab",
+        "stone",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "houses/house_40",
+      "category": "houses",
+      "name": "house_40",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_40.litematic",
+      "size": [
+        23,
+        14,
+        24
+      ],
+      "blocks": 2532,
+      "top_blocks": [
+        "stone",
+        "coarse_dirt",
+        "spruce_stairs",
+        "andesite",
+        "cobblestone",
+        "spruce_slab"
+      ]
+    },
+    {
+      "id": "houses/house_41",
+      "category": "houses",
+      "name": "house_41",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_41.litematic",
+      "size": [
+        23,
+        14,
+        24
+      ],
+      "blocks": 2510,
+      "top_blocks": [
+        "oak_planks",
+        "brown_concrete_powder",
+        "dark_oak_stairs",
+        "dark_oak_slab",
+        "dark_oak_planks",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "houses/house_42",
+      "category": "houses",
+      "name": "house_42",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_42.litematic",
+      "size": [
+        21,
+        15,
+        19
+      ],
+      "blocks": 2473,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "cyan_wool",
+        "spruce_slab",
+        "spruce_stairs",
+        "stripped_spruce_wood",
+        "stone"
+      ]
+    },
+    {
+      "id": "houses/house_43",
+      "category": "houses",
+      "name": "house_43",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_43.litematic",
+      "size": [
+        19,
+        16,
+        22
+      ],
+      "blocks": 2423,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "lime_terracotta",
+        "jungle_stairs",
+        "stone",
+        "stone_bricks",
+        "jungle_slab"
+      ]
+    },
+    {
+      "id": "houses/house_44",
+      "category": "houses",
+      "name": "house_44",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_44.litematic",
+      "size": [
+        19,
+        16,
+        22
+      ],
+      "blocks": 2358,
+      "top_blocks": [
+        "diorite",
+        "dark_prismarine",
+        "stone_bricks",
+        "spruce_stairs",
+        "spruce_slab",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "houses/house_45",
+      "category": "houses",
+      "name": "house_45",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_45.litematic",
+      "size": [
+        19,
+        26,
+        15
+      ],
+      "blocks": 2333,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "soul_sand",
+        "spruce_stairs",
+        "nether_wart",
+        "spruce_slab",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "houses/house_46",
+      "category": "houses",
+      "name": "house_46",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_46.litematic",
+      "size": [
+        19,
+        26,
+        15
+      ],
+      "blocks": 2269,
+      "top_blocks": [
+        "diorite",
+        "dark_prismarine",
+        "spruce_stairs",
+        "spruce_slab",
+        "oak_wood",
+        "stone_bricks"
+      ]
+    },
+    {
+      "id": "houses/house_47",
+      "category": "houses",
+      "name": "house_47",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_47.litematic",
+      "size": [
+        19,
+        26,
+        15
+      ],
+      "blocks": 2231,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "cyan_wool",
+        "spruce_stairs",
+        "spruce_slab",
+        "oak_wood",
+        "stone"
+      ]
+    },
+    {
+      "id": "houses/house_48",
+      "category": "houses",
+      "name": "house_48",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_48.litematic",
+      "size": [
+        25,
+        16,
+        21
+      ],
+      "blocks": 2128,
+      "top_blocks": [
+        "hay_block",
+        "brown_mushroom_block",
+        "spruce_stairs",
+        "spruce_slab",
+        "stone",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "houses/house_49",
+      "category": "houses",
+      "name": "house_49",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_49.litematic",
+      "size": [
+        25,
+        16,
+        21
+      ],
+      "blocks": 2081,
+      "top_blocks": [
+        "brown_concrete_powder",
+        "oak_planks",
+        "dark_oak_stairs",
+        "dark_oak_slab",
+        "dark_oak_planks",
+        "oak_wood"
+      ]
+    },
+    {
+      "id": "houses/house_50",
+      "category": "houses",
+      "name": "house_50",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_50.litematic",
+      "size": [
+        25,
+        16,
+        21
+      ],
+      "blocks": 2081,
+      "top_blocks": [
+        "red_wool",
+        "brown_mushroom_block",
+        "spruce_stairs",
+        "red_terracotta",
+        "spruce_slab",
+        "smooth_stone"
+      ]
+    },
+    {
+      "id": "houses/house_51",
+      "category": "houses",
+      "name": "house_51",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_51.litematic",
+      "size": [
+        21,
+        21,
+        17
+      ],
+      "blocks": 1998,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "bricks",
+        "oak_wood",
+        "spruce_stairs",
+        "spruce_slab",
+        "spruce_trapdoor"
+      ]
+    },
+    {
+      "id": "houses/house_52",
+      "category": "houses",
+      "name": "house_52",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_52.litematic",
+      "size": [
+        17,
+        16,
+        19
+      ],
+      "blocks": 1835,
+      "top_blocks": [
+        "soul_sand",
+        "brown_mushroom_block",
+        "spruce_stairs",
+        "nether_wart",
+        "stripped_spruce_wood",
+        "spruce_slab"
+      ]
+    },
+    {
+      "id": "houses/house_53",
+      "category": "houses",
+      "name": "house_53",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_53.litematic",
+      "size": [
+        17,
+        16,
+        19
+      ],
+      "blocks": 1697,
+      "top_blocks": [
+        "brown_concrete_powder",
+        "dark_oak_stairs",
+        "oak_planks",
+        "stripped_spruce_wood",
+        "dark_oak_slab",
+        "dark_oak_planks"
+      ]
+    },
+    {
+      "id": "houses/house_54",
+      "category": "houses",
+      "name": "house_54",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_54.litematic",
+      "size": [
+        17,
+        16,
+        19
+      ],
+      "blocks": 1697,
+      "top_blocks": [
+        "red_wool",
+        "brown_mushroom_block",
+        "spruce_stairs",
+        "stripped_spruce_wood",
+        "red_terracotta",
+        "spruce_slab"
+      ]
+    },
+    {
+      "id": "houses/house_55",
+      "category": "houses",
+      "name": "house_55",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_55.litematic",
+      "size": [
+        16,
+        21,
+        19
+      ],
+      "blocks": 1582,
+      "top_blocks": [
+        "dark_prismarine",
+        "spruce_stairs",
+        "diorite",
+        "stripped_spruce_wood",
+        "spruce_fence",
+        "spruce_trapdoor"
+      ]
+    },
+    {
+      "id": "houses/house_56",
+      "category": "houses",
+      "name": "house_56",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_56.litematic",
+      "size": [
+        16,
+        21,
+        19
+      ],
+      "blocks": 1524,
+      "top_blocks": [
+        "bricks",
+        "spruce_stairs",
+        "brown_mushroom_block",
+        "stripped_spruce_wood",
+        "spruce_fence",
+        "spruce_trapdoor"
+      ]
+    },
+    {
+      "id": "houses/house_57",
+      "category": "houses",
+      "name": "house_57",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_57.litematic",
+      "size": [
+        16,
+        16,
+        20
+      ],
+      "blocks": 1443,
+      "top_blocks": [
+        "lime_terracotta",
+        "brown_mushroom_block",
+        "jungle_stairs",
+        "short_grass",
+        "stripped_spruce_wood",
+        "jungle_slab"
+      ]
+    },
+    {
+      "id": "houses/house_58",
+      "category": "houses",
+      "name": "house_58",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_58.litematic",
+      "size": [
+        16,
+        16,
+        20
+      ],
+      "blocks": 1355,
+      "top_blocks": [
+        "brown_concrete_powder",
+        "oak_planks",
+        "dark_oak_stairs",
+        "stripped_spruce_wood",
+        "dark_oak_slab",
+        "dark_oak_planks"
+      ]
+    },
+    {
+      "id": "houses/house_59",
+      "category": "houses",
+      "name": "house_59",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_59.litematic",
+      "size": [
+        9,
+        12,
+        7
+      ],
+      "blocks": 371,
+      "top_blocks": [
+        "brown_mushroom_block",
+        "jungle_stairs",
+        "lime_terracotta",
+        "oak_wood",
+        "short_grass",
+        "stone"
+      ]
+    },
+    {
+      "id": "houses/house_60",
+      "category": "houses",
+      "name": "house_60",
+      "source": "HousePackassets.schem",
+      "path": "houses/house_60.litematic",
+      "size": [
+        9,
+        12,
+        7
+      ],
+      "blocks": 350,
+      "top_blocks": [
+        "oak_planks",
+        "dark_oak_stairs",
+        "brown_concrete_powder",
+        "oak_wood",
+        "dark_oak_planks",
+        "dark_oak_slab"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_01",
+      "category": "sky_islands",
+      "name": "cloud_01",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_01.litematic",
+      "size": [
+        68,
+        35,
+        60
+      ],
+      "blocks": 83145,
+      "top_blocks": [
+        "mud",
+        "tuff",
+        "gray_concrete_powder",
+        "chiseled_nether_bricks",
+        "gray_wool",
+        "moss_block"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_02",
+      "category": "sky_islands",
+      "name": "cloud_02",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_02.litematic",
+      "size": [
+        58,
+        31,
+        46
+      ],
+      "blocks": 50327,
+      "top_blocks": [
+        "tuff",
+        "chiseled_nether_bricks",
+        "gray_wool",
+        "gray_concrete_powder",
+        "moss_block",
+        "mud"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_03",
+      "category": "sky_islands",
+      "name": "cloud_03",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_03.litematic",
+      "size": [
+        44,
+        27,
+        48
+      ],
+      "blocks": 33215,
+      "top_blocks": [
+        "gray_concrete_powder",
+        "tuff",
+        "mud",
+        "chiseled_nether_bricks",
+        "moss_block",
+        "gray_wool"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_04",
+      "category": "sky_islands",
+      "name": "cloud_04",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_04.litematic",
+      "size": [
+        40,
+        45,
+        36
+      ],
+      "blocks": 32100,
+      "top_blocks": [
+        "tuff",
+        "cracked_stone_bricks",
+        "gray_concrete_powder",
+        "mud",
+        "moss_block",
+        "gray_wool"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_05",
+      "category": "sky_islands",
+      "name": "cloud_05",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_05.litematic",
+      "size": [
+        73,
+        78,
+        38
+      ],
+      "blocks": 30388,
+      "top_blocks": [
+        "diorite",
+        "tuff",
+        "basalt",
+        "snow_block",
+        "light_gray_concrete_powder",
+        "polished_diorite"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_06",
+      "category": "sky_islands",
+      "name": "cloud_06",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_06.litematic",
+      "size": [
+        36,
+        46,
+        32
+      ],
+      "blocks": 24087,
+      "top_blocks": [
+        "tuff",
+        "cracked_stone_bricks",
+        "gray_concrete_powder",
+        "mud",
+        "chiseled_nether_bricks",
+        "moss_block"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_07",
+      "category": "sky_islands",
+      "name": "cloud_07",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_07.litematic",
+      "size": [
+        36,
+        39,
+        32
+      ],
+      "blocks": 22910,
+      "top_blocks": [
+        "tuff",
+        "gray_concrete_powder",
+        "cracked_stone_bricks",
+        "mud",
+        "moss_block",
+        "gray_wool"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_08",
+      "category": "sky_islands",
+      "name": "cloud_08",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_08.litematic",
+      "size": [
+        42,
+        26,
+        44
+      ],
+      "blocks": 15283,
+      "top_blocks": [
+        "diorite",
+        "tuff",
+        "basalt",
+        "snow_block",
+        "light_gray_concrete_powder",
+        "acacia_wood"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_09",
+      "category": "sky_islands",
+      "name": "cloud_09",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_09.litematic",
+      "size": [
+        46,
+        58,
+        35
+      ],
+      "blocks": 14291,
+      "top_blocks": [
+        "diorite",
+        "tuff",
+        "basalt",
+        "snow_block",
+        "white_concrete",
+        "white_wool"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_10",
+      "category": "sky_islands",
+      "name": "cloud_10",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_10.litematic",
+      "size": [
+        25,
+        37,
+        29
+      ],
+      "blocks": 12624,
+      "top_blocks": [
+        "tuff",
+        "gray_concrete_powder",
+        "chiseled_nether_bricks",
+        "mud",
+        "moss_block",
+        "gray_wool"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_11",
+      "category": "sky_islands",
+      "name": "cloud_11",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_11.litematic",
+      "size": [
+        43,
+        31,
+        30
+      ],
+      "blocks": 12358,
+      "top_blocks": [
+        "diorite",
+        "tuff",
+        "basalt",
+        "snow_block",
+        "light_gray_concrete_powder",
+        "clay"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_12",
+      "category": "sky_islands",
+      "name": "cloud_12",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_12.litematic",
+      "size": [
+        52,
+        60,
+        29
+      ],
+      "blocks": 12294,
+      "top_blocks": [
+        "diorite",
+        "tuff",
+        "basalt",
+        "snow_block",
+        "light_gray_concrete_powder",
+        "acacia_wood"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_13",
+      "category": "sky_islands",
+      "name": "cloud_13",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_13.litematic",
+      "size": [
+        20,
+        43,
+        21
+      ],
+      "blocks": 10712,
+      "top_blocks": [
+        "tuff",
+        "gray_concrete_powder",
+        "mud",
+        "chiseled_nether_bricks",
+        "cracked_stone_bricks",
+        "gray_wool"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_14",
+      "category": "sky_islands",
+      "name": "cloud_14",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_14.litematic",
+      "size": [
+        41,
+        19,
+        35
+      ],
+      "blocks": 10113,
+      "top_blocks": [
+        "diorite",
+        "tuff",
+        "basalt",
+        "snow_block",
+        "white_wool",
+        "acacia_wood"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_15",
+      "category": "sky_islands",
+      "name": "cloud_15",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_15.litematic",
+      "size": [
+        21,
+        37,
+        25
+      ],
+      "blocks": 8952,
+      "top_blocks": [
+        "tuff",
+        "gray_concrete_powder",
+        "chiseled_nether_bricks",
+        "moss_block",
+        "mud",
+        "gray_wool"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_16",
+      "category": "sky_islands",
+      "name": "cloud_16",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_16.litematic",
+      "size": [
+        35,
+        32,
+        26
+      ],
+      "blocks": 7958,
+      "top_blocks": [
+        "diorite",
+        "tuff",
+        "light_gray_concrete_powder",
+        "polished_diorite",
+        "basalt",
+        "white_concrete"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_17",
+      "category": "sky_islands",
+      "name": "cloud_17",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_17.litematic",
+      "size": [
+        31,
+        13,
+        37
+      ],
+      "blocks": 6883,
+      "top_blocks": [
+        "diorite",
+        "tuff",
+        "basalt",
+        "snow_block",
+        "white_wool",
+        "clay"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_18",
+      "category": "sky_islands",
+      "name": "cloud_18",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_18.litematic",
+      "size": [
+        17,
+        36,
+        18
+      ],
+      "blocks": 5013,
+      "top_blocks": [
+        "tuff",
+        "mud",
+        "gray_concrete_powder",
+        "cracked_stone_bricks",
+        "moss_block",
+        "gray_wool"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_19",
+      "category": "sky_islands",
+      "name": "cloud_19",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_19.litematic",
+      "size": [
+        13,
+        31,
+        12
+      ],
+      "blocks": 2025,
+      "top_blocks": [
+        "gray_concrete_powder",
+        "tuff",
+        "mud",
+        "gray_wool",
+        "chiseled_nether_bricks",
+        "moss_block"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_20",
+      "category": "sky_islands",
+      "name": "cloud_20",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_20.litematic",
+      "size": [
+        19,
+        32,
+        36
+      ],
+      "blocks": 1480,
+      "top_blocks": [
+        "cobblestone",
+        "andesite",
+        "diorite",
+        "nether_bricks",
+        "clay",
+        "light_gray_concrete_powder"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_21",
+      "category": "sky_islands",
+      "name": "cloud_21",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_21.litematic",
+      "size": [
+        20,
+        12,
+        18
+      ],
+      "blocks": 1458,
+      "top_blocks": [
+        "diorite",
+        "tuff",
+        "basalt",
+        "snow_block",
+        "acacia_wood",
+        "white_wool"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_22",
+      "category": "sky_islands",
+      "name": "cloud_22",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_22.litematic",
+      "size": [
+        13,
+        24,
+        20
+      ],
+      "blocks": 1185,
+      "top_blocks": [
+        "cobblestone",
+        "andesite",
+        "diorite",
+        "nether_bricks",
+        "light_gray_concrete_powder",
+        "clay"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_23",
+      "category": "sky_islands",
+      "name": "cloud_23",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_23.litematic",
+      "size": [
+        12,
+        36,
+        30
+      ],
+      "blocks": 1142,
+      "top_blocks": [
+        "cobblestone",
+        "andesite",
+        "diorite",
+        "nether_bricks",
+        "light_gray_concrete_powder",
+        "clay"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_24",
+      "category": "sky_islands",
+      "name": "cloud_24",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_24.litematic",
+      "size": [
+        10,
+        21,
+        24
+      ],
+      "blocks": 1113,
+      "top_blocks": [
+        "andesite",
+        "cobblestone",
+        "diorite",
+        "nether_bricks",
+        "clay",
+        "light_gray_concrete_powder"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_25",
+      "category": "sky_islands",
+      "name": "cloud_25",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_25.litematic",
+      "size": [
+        9,
+        11,
+        16
+      ],
+      "blocks": 640,
+      "top_blocks": [
+        "andesite",
+        "cobblestone",
+        "diorite",
+        "nether_bricks",
+        "clay",
+        "light_gray_concrete_powder"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_26",
+      "category": "sky_islands",
+      "name": "cloud_26",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_26.litematic",
+      "size": [
+        12,
+        15,
+        11
+      ],
+      "blocks": 436,
+      "top_blocks": [
+        "gray_concrete",
+        "light_blue_terracotta",
+        "andesite",
+        "purple_stained_glass_pane",
+        "cobblestone",
+        "gray_concrete_powder"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_27",
+      "category": "sky_islands",
+      "name": "cloud_27",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_27.litematic",
+      "size": [
+        11,
+        17,
+        10
+      ],
+      "blocks": 381,
+      "top_blocks": [
+        "gray_concrete",
+        "light_blue_terracotta",
+        "andesite",
+        "cobblestone",
+        "gray_concrete_powder",
+        "purple_stained_glass_pane"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_28",
+      "category": "sky_islands",
+      "name": "cloud_28",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_28.litematic",
+      "size": [
+        10,
+        15,
+        13
+      ],
+      "blocks": 345,
+      "top_blocks": [
+        "light_blue_terracotta",
+        "cobblestone",
+        "gray_concrete",
+        "andesite",
+        "purple_stained_glass_pane",
+        "gray_concrete_powder"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_29",
+      "category": "sky_islands",
+      "name": "cloud_29",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_29.litematic",
+      "size": [
+        10,
+        14,
+        11
+      ],
+      "blocks": 298,
+      "top_blocks": [
+        "andesite",
+        "light_blue_terracotta",
+        "cobblestone",
+        "purple_stained_glass_pane",
+        "stone",
+        "purple_concrete_powder"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_30",
+      "category": "sky_islands",
+      "name": "cloud_30",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_30.litematic",
+      "size": [
+        7,
+        11,
+        6
+      ],
+      "blocks": 138,
+      "top_blocks": [
+        "light_blue_terracotta",
+        "cobblestone",
+        "purple_stained_glass_pane",
+        "gray_concrete",
+        "stone",
+        "andesite"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_31",
+      "category": "sky_islands",
+      "name": "cloud_31",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_31.litematic",
+      "size": [
+        6,
+        11,
+        5
+      ],
+      "blocks": 79,
+      "top_blocks": [
+        "light_blue_terracotta",
+        "purple_stained_glass_pane",
+        "andesite",
+        "stone",
+        "cobblestone",
+        "cyan_terracotta"
+      ]
+    },
+    {
+      "id": "sky_islands/cloud_32",
+      "category": "sky_islands",
+      "name": "cloud_32",
+      "source": "cloudlandassets_1.21.schem",
+      "path": "sky_islands/cloud_32.litematic",
+      "size": [
+        3,
+        6,
+        5
+      ],
+      "blocks": 60,
+      "top_blocks": [
+        "tuff",
+        "acacia_wood",
+        "diorite",
+        "light_gray_wool",
+        "deepslate_copper_ore",
+        "polished_diorite"
+      ]
+    },
+    {
+      "id": "spawn_points/spawn_point_01",
+      "category": "spawn_points",
+      "name": "spawn_point_01",
+      "source": "spawn_points.schem",
+      "path": "spawn_points/spawn_point_01.litematic",
+      "size": [
+        29,
+        33,
+        29
+      ],
+      "blocks": 8622,
+      "top_blocks": [
+        "warped_planks",
+        "cyan_concrete",
+        "light_blue_wool",
+        "polished_andesite",
+        "light_gray_concrete",
+        "light_gray_banner"
+      ]
+    },
+    {
+      "id": "spawn_points/spawn_point_02",
+      "category": "spawn_points",
+      "name": "spawn_point_02",
+      "source": "spawn_points.schem",
+      "path": "spawn_points/spawn_point_02.litematic",
+      "size": [
+        27,
+        34,
+        27
+      ],
+      "blocks": 7842,
+      "top_blocks": [
+        "warped_planks",
+        "cyan_concrete",
+        "clay",
+        "polished_andesite",
+        "light_gray_banner",
+        "light_gray_concrete"
+      ]
+    },
+    {
+      "id": "spawn_points/spawn_point_03",
+      "category": "spawn_points",
+      "name": "spawn_point_03",
+      "source": "spawn_points.schem",
+      "path": "spawn_points/spawn_point_03.litematic",
+      "size": [
+        25,
+        31,
+        25
+      ],
+      "blocks": 5268,
+      "top_blocks": [
+        "cyan_concrete",
+        "light_blue_wool",
+        "stone",
+        "andesite",
+        "cyan_concrete_powder",
+        "warped_planks"
+      ]
+    },
+    {
+      "id": "spawn_points/spawn_point_04",
+      "category": "spawn_points",
+      "name": "spawn_point_04",
+      "source": "spawn_points.schem",
+      "path": "spawn_points/spawn_point_04.litematic",
+      "size": [
+        23,
+        31,
+        23
+      ],
+      "blocks": 4975,
+      "top_blocks": [
+        "cyan_concrete",
+        "light_blue_wool",
+        "stone",
+        "warped_planks",
+        "andesite",
+        "polished_andesite"
+      ]
+    },
+    {
+      "id": "spawn_points/spawn_point_05",
+      "category": "spawn_points",
+      "name": "spawn_point_05",
+      "source": "spawn_points.schem",
+      "path": "spawn_points/spawn_point_05.litematic",
+      "size": [
+        23,
+        31,
+        23
+      ],
+      "blocks": 4739,
+      "top_blocks": [
+        "cyan_concrete",
+        "stone",
+        "light_blue_wool",
+        "andesite",
+        "tuff_bricks",
+        "cyan_concrete_powder"
+      ]
+    },
+    {
+      "id": "spawn_points/spawn_point_06",
+      "category": "spawn_points",
+      "name": "spawn_point_06",
+      "source": "spawn_points.schem",
+      "path": "spawn_points/spawn_point_06.litematic",
+      "size": [
+        27,
+        6,
+        27
+      ],
+      "blocks": 1530,
+      "top_blocks": [
+        "light_blue_wool",
+        "polished_andesite",
+        "grass_block",
+        "chiseled_stone_bricks",
+        "light_gray_concrete_powder",
+        "polished_tuff_slab"
+      ]
+    },
+    {
+      "id": "spawn_points/spawn_point_07",
+      "category": "spawn_points",
+      "name": "spawn_point_07",
+      "source": "spawn_points.schem",
+      "path": "spawn_points/spawn_point_07.litematic",
+      "size": [
+        25,
+        5,
+        25
+      ],
+      "blocks": 1487,
+      "top_blocks": [
+        "light_blue_wool",
+        "stone",
+        "andesite_stairs",
+        "smooth_stone",
+        "polished_andesite",
+        "stone_stairs"
+      ]
+    },
+    {
+      "id": "spawn_points/spawn_point_08",
+      "category": "spawn_points",
+      "name": "spawn_point_08",
+      "source": "spawn_points.schem",
+      "path": "spawn_points/spawn_point_08.litematic",
+      "size": [
+        25,
+        6,
+        25
+      ],
+      "blocks": 1397,
+      "top_blocks": [
+        "light_blue_wool",
+        "cobblestone_stairs",
+        "stone",
+        "andesite_stairs",
+        "clay",
+        "stone_stairs"
+      ]
+    },
+    {
+      "id": "spawn_points/spawn_point_09",
+      "category": "spawn_points",
+      "name": "spawn_point_09",
+      "source": "spawn_points.schem",
+      "path": "spawn_points/spawn_point_09.litematic",
+      "size": [
+        25,
+        6,
+        25
+      ],
+      "blocks": 1395,
+      "top_blocks": [
+        "light_blue_wool",
+        "deepslate",
+        "tuff",
+        "mud",
+        "stone",
+        "polished_andesite_stairs"
+      ]
+    },
+    {
+      "id": "spawn_points/spawn_point_10",
+      "category": "spawn_points",
+      "name": "spawn_point_10",
+      "source": "spawn_points.schem",
+      "path": "spawn_points/spawn_point_10.litematic",
+      "size": [
+        27,
+        4,
+        27
+      ],
+      "blocks": 1343,
+      "top_blocks": [
+        "clay",
+        "light_gray_concrete_powder",
+        "cobblestone_stairs",
+        "smooth_stone",
+        "stone_bricks",
+        "stone_stairs"
+      ]
+    },
+    {
+      "id": "spawn_points/spawn_point_11",
+      "category": "spawn_points",
+      "name": "spawn_point_11",
+      "source": "spawn_points.schem",
+      "path": "spawn_points/spawn_point_11.litematic",
+      "size": [
+        25,
+        5,
+        25
+      ],
+      "blocks": 1258,
+      "top_blocks": [
+        "light_blue_wool",
+        "stone_bricks",
+        "cobblestone_stairs",
+        "polished_tuff_slab",
+        "chiseled_stone_bricks",
+        "andesite_stairs"
+      ]
+    },
+    {
+      "id": "spawn_points/spawn_point_12",
+      "category": "spawn_points",
+      "name": "spawn_point_12",
+      "source": "spawn_points.schem",
+      "path": "spawn_points/spawn_point_12.litematic",
+      "size": [
+        23,
+        8,
+        23
+      ],
+      "blocks": 1038,
+      "top_blocks": [
+        "light_blue_wool",
+        "chiseled_stone_bricks",
+        "polished_tuff_slab",
+        "stone_bricks",
+        "oak_leaves",
+        "light_gray_concrete_powder"
+      ]
+    },
+    {
+      "id": "spawn_points/spawn_point_13",
+      "category": "spawn_points",
+      "name": "spawn_point_13",
+      "source": "spawn_points.schem",
+      "path": "spawn_points/spawn_point_13.litematic",
+      "size": [
+        15,
+        17,
+        15
+      ],
+      "blocks": 1001,
+      "top_blocks": [
+        "warped_planks",
+        "andesite_wall",
+        "andesite",
+        "stone_bricks",
+        "andesite_stairs",
+        "light_blue_wool"
+      ]
+    },
+    {
+      "id": "spawn_points/spawn_point_14",
+      "category": "spawn_points",
+      "name": "spawn_point_14",
+      "source": "spawn_points.schem",
+      "path": "spawn_points/spawn_point_14.litematic",
+      "size": [
+        23,
+        4,
+        23
+      ],
+      "blocks": 934,
+      "top_blocks": [
+        "light_blue_wool",
+        "smooth_stone",
+        "polished_andesite_stairs",
+        "andesite",
+        "gravel",
+        "cobblestone_stairs"
+      ]
+    },
+    {
+      "id": "spawn_points/spawn_point_15",
+      "category": "spawn_points",
+      "name": "spawn_point_15",
+      "source": "spawn_points.schem",
+      "path": "spawn_points/spawn_point_15.litematic",
+      "size": [
+        21,
+        6,
+        21
+      ],
+      "blocks": 615,
+      "top_blocks": [
+        "light_blue_wool",
+        "smooth_stone",
+        "andesite_slab",
+        "polished_tuff_slab",
+        "chiseled_stone_bricks",
+        "cobblestone_stairs"
+      ]
+    },
+    {
+      "id": "spawn_points/spawn_point_16",
+      "category": "spawn_points",
+      "name": "spawn_point_16",
+      "source": "spawn_points.schem",
+      "path": "spawn_points/spawn_point_16.litematic",
+      "size": [
+        13,
+        3,
+        13
+      ],
+      "blocks": 256,
+      "top_blocks": [
+        "light_blue_wool",
+        "andesite_slab",
+        "polished_tuff_slab",
+        "chiseled_stone_bricks",
+        "polished_andesite",
+        "stone_bricks"
+      ]
+    },
+    {
+      "id": "rocks/rock_01",
+      "category": "rocks",
+      "name": "rock_01",
+      "source": "valturyterrainasset.schem",
+      "path": "rocks/rock_01.litematic",
+      "size": [
+        52,
+        46,
+        80
+      ],
+      "blocks": 60071,
+      "top_blocks": [
+        "light_gray_concrete_powder",
+        "stone",
+        "andesite",
+        "green_wool",
+        "grass_block",
+        "black_terracotta"
+      ]
+    },
+    {
+      "id": "rocks/rock_02",
+      "category": "rocks",
+      "name": "rock_02",
+      "source": "valturyterrainasset.schem",
+      "path": "rocks/rock_02.litematic",
+      "size": [
+        65,
+        56,
+        71
+      ],
+      "blocks": 59760,
+      "top_blocks": [
+        "light_gray_concrete_powder",
+        "stone",
+        "andesite",
+        "green_wool",
+        "grass_block",
+        "black_terracotta"
+      ]
+    },
+    {
+      "id": "rocks/rock_03",
+      "category": "rocks",
+      "name": "rock_03",
+      "source": "valturyterrainasset.schem",
+      "path": "rocks/rock_03.litematic",
+      "size": [
+        64,
+        42,
+        93
+      ],
+      "blocks": 58861,
+      "top_blocks": [
+        "light_gray_concrete_powder",
+        "andesite",
+        "stone",
+        "green_wool",
+        "grass_block",
+        "black_terracotta"
+      ]
+    },
+    {
+      "id": "rocks/rock_04",
+      "category": "rocks",
+      "name": "rock_04",
+      "source": "valturyterrainasset.schem",
+      "path": "rocks/rock_04.litematic",
+      "size": [
+        48,
+        43,
+        31
+      ],
+      "blocks": 23602,
+      "top_blocks": [
+        "light_gray_concrete_powder",
+        "stone",
+        "andesite",
+        "green_wool",
+        "grass_block",
+        "black_terracotta"
+      ]
+    },
+    {
+      "id": "rocks/rock_05",
+      "category": "rocks",
+      "name": "rock_05",
+      "source": "valturyterrainasset.schem",
+      "path": "rocks/rock_05.litematic",
+      "size": [
+        63,
+        13,
+        53
+      ],
+      "blocks": 23060,
+      "top_blocks": [
+        "light_gray_concrete_powder",
+        "stone",
+        "andesite",
+        "grass_block",
+        "green_wool",
+        "black_terracotta"
+      ]
+    },
+    {
+      "id": "rocks/rock_06",
+      "category": "rocks",
+      "name": "rock_06",
+      "source": "valturyterrainasset.schem",
+      "path": "rocks/rock_06.litematic",
+      "size": [
+        61,
+        14,
+        46
+      ],
+      "blocks": 21917,
+      "top_blocks": [
+        "light_gray_concrete_powder",
+        "stone",
+        "andesite",
+        "grass_block",
+        "green_wool",
+        "black_terracotta"
+      ]
+    },
+    {
+      "id": "rocks/rock_07",
+      "category": "rocks",
+      "name": "rock_07",
+      "source": "valturyterrainasset.schem",
+      "path": "rocks/rock_07.litematic",
+      "size": [
+        52,
+        13,
+        54
+      ],
+      "blocks": 19781,
+      "top_blocks": [
+        "light_gray_concrete_powder",
+        "stone",
+        "andesite",
+        "grass_block",
+        "green_wool"
+      ]
+    },
+    {
+      "id": "rocks/rock_08",
+      "category": "rocks",
+      "name": "rock_08",
+      "source": "valturyterrainasset.schem",
+      "path": "rocks/rock_08.litematic",
+      "size": [
+        31,
+        31,
+        49
+      ],
+      "blocks": 18433,
+      "top_blocks": [
+        "light_gray_concrete_powder",
+        "stone",
+        "andesite",
+        "green_wool",
+        "grass_block",
+        "black_terracotta"
+      ]
+    },
+    {
+      "id": "rocks/rock_09",
+      "category": "rocks",
+      "name": "rock_09",
+      "source": "valturyterrainasset.schem",
+      "path": "rocks/rock_09.litematic",
+      "size": [
+        48,
+        24,
+        31
+      ],
+      "blocks": 15711,
+      "top_blocks": [
+        "light_gray_concrete_powder",
+        "andesite",
+        "stone",
+        "green_wool",
+        "grass_block",
+        "black_terracotta"
+      ]
+    },
+    {
+      "id": "rocks/rock_10",
+      "category": "rocks",
+      "name": "rock_10",
+      "source": "valturyterrainasset.schem",
+      "path": "rocks/rock_10.litematic",
+      "size": [
+        28,
+        23,
+        37
+      ],
+      "blocks": 11485,
+      "top_blocks": [
+        "light_gray_concrete_powder",
+        "stone",
+        "andesite",
+        "green_wool",
+        "grass_block",
+        "black_terracotta"
+      ]
+    },
+    {
+      "id": "rocks/rock_11",
+      "category": "rocks",
+      "name": "rock_11",
+      "source": "valturyterrainasset.schem",
+      "path": "rocks/rock_11.litematic",
+      "size": [
+        26,
+        20,
+        37
+      ],
+      "blocks": 9196,
+      "top_blocks": [
+        "light_gray_concrete_powder",
+        "stone",
+        "andesite",
+        "green_wool",
+        "grass_block",
+        "black_terracotta"
+      ]
+    },
+    {
+      "id": "rocks/rock_12",
+      "category": "rocks",
+      "name": "rock_12",
+      "source": "valturyterrainasset.schem",
+      "path": "rocks/rock_12.litematic",
+      "size": [
+        25,
+        15,
+        37
+      ],
+      "blocks": 8051,
+      "top_blocks": [
+        "light_gray_concrete_powder",
+        "stone",
+        "andesite",
+        "green_wool",
+        "grass_block",
+        "black_terracotta"
+      ]
+    },
+    {
+      "id": "rocks/rock_13",
+      "category": "rocks",
+      "name": "rock_13",
+      "source": "valturyterrainasset.schem",
+      "path": "rocks/rock_13.litematic",
+      "size": [
+        22,
+        32,
+        23
+      ],
+      "blocks": 6785,
+      "top_blocks": [
+        "light_gray_concrete_powder",
+        "stone",
+        "andesite",
+        "green_wool"
+      ]
+    },
+    {
+      "id": "rocks/rock_14",
+      "category": "rocks",
+      "name": "rock_14",
+      "source": "valturyterrainasset.schem",
+      "path": "rocks/rock_14.litematic",
+      "size": [
+        30,
+        21,
+        28
+      ],
+      "blocks": 6496,
+      "top_blocks": [
+        "light_gray_concrete_powder",
+        "stone",
+        "andesite",
+        "green_wool",
+        "grass_block"
+      ]
+    },
+    {
+      "id": "rocks/rock_15",
+      "category": "rocks",
+      "name": "rock_15",
+      "source": "valturyterrainasset.schem",
+      "path": "rocks/rock_15.litematic",
+      "size": [
+        23,
+        24,
+        22
+      ],
+      "blocks": 6164,
+      "top_blocks": [
+        "light_gray_concrete_powder",
+        "stone",
+        "andesite",
+        "green_wool"
+      ]
+    },
+    {
+      "id": "rocks/rock_16",
+      "category": "rocks",
+      "name": "rock_16",
+      "source": "valturyterrainasset.schem",
+      "path": "rocks/rock_16.litematic",
+      "size": [
+        27,
+        12,
+        22
+      ],
+      "blocks": 4600,
+      "top_blocks": [
+        "light_gray_concrete_powder",
+        "stone",
+        "andesite",
+        "green_wool",
+        "grass_block"
+      ]
+    },
+    {
+      "id": "rocks/rock_17",
+      "category": "rocks",
+      "name": "rock_17",
+      "source": "valturyterrainasset.schem",
+      "path": "rocks/rock_17.litematic",
+      "size": [
+        23,
+        24,
+        17
+      ],
+      "blocks": 4195,
+      "top_blocks": [
+        "light_gray_concrete_powder",
+        "stone",
+        "andesite",
+        "green_wool"
+      ]
+    },
+    {
+      "id": "rocks/rock_18",
+      "category": "rocks",
+      "name": "rock_18",
+      "source": "valturyterrainasset.schem",
+      "path": "rocks/rock_18.litematic",
+      "size": [
+        21,
+        14,
+        24
+      ],
+      "blocks": 3738,
+      "top_blocks": [
+        "light_gray_concrete_powder",
+        "stone",
+        "andesite",
+        "green_wool",
+        "grass_block"
+      ]
+    },
+    {
+      "id": "rocks/rock_19",
+      "category": "rocks",
+      "name": "rock_19",
+      "source": "valturyterrainasset.schem",
+      "path": "rocks/rock_19.litematic",
+      "size": [
+        15,
+        24,
+        12
+      ],
+      "blocks": 2892,
+      "top_blocks": [
+        "light_gray_concrete_powder",
+        "stone",
+        "andesite",
+        "green_wool"
+      ]
+    },
+    {
+      "id": "rocks/rock_20",
+      "category": "rocks",
+      "name": "rock_20",
+      "source": "valturyterrainasset.schem",
+      "path": "rocks/rock_20.litematic",
+      "size": [
+        9,
+        21,
+        8
+      ],
+      "blocks": 1048,
+      "top_blocks": [
+        "light_gray_concrete_powder",
+        "stone",
+        "andesite",
+        "green_wool"
+      ]
+    },
+    {
+      "id": "rocks/rock_21",
+      "category": "rocks",
+      "name": "rock_21",
+      "source": "valturyterrainasset.schem",
+      "path": "rocks/rock_21.litematic",
+      "size": [
+        9,
+        21,
+        8
+      ],
+      "blocks": 1048,
+      "top_blocks": [
+        "light_gray_concrete_powder",
+        "stone",
+        "andesite",
+        "green_wool"
+      ]
+    },
+    {
+      "id": "rocks/rock_22",
+      "category": "rocks",
+      "name": "rock_22",
+      "source": "valturyterrainasset.schem",
+      "path": "rocks/rock_22.litematic",
+      "size": [
+        9,
+        21,
+        8
+      ],
+      "blocks": 1048,
+      "top_blocks": [
+        "light_gray_concrete_powder",
+        "stone",
+        "andesite",
+        "green_wool"
+      ]
+    },
+    {
+      "id": "rocks/rock_23",
+      "category": "rocks",
+      "name": "rock_23",
+      "source": "valturyterrainasset.schem",
+      "path": "rocks/rock_23.litematic",
+      "size": [
+        7,
+        21,
+        7
+      ],
+      "blocks": 659,
+      "top_blocks": [
+        "stone",
+        "light_gray_concrete_powder",
+        "andesite",
+        "green_wool"
+      ]
+    },
+    {
+      "id": "rocks/rock_24",
+      "category": "rocks",
+      "name": "rock_24",
+      "source": "valturyterrainasset.schem",
+      "path": "rocks/rock_24.litematic",
+      "size": [
+        7,
+        21,
+        7
+      ],
+      "blocks": 654,
+      "top_blocks": [
+        "stone",
+        "light_gray_concrete_powder",
+        "andesite",
+        "green_wool"
+      ]
+    },
+    {
+      "id": "rocks/rock_25",
+      "category": "rocks",
+      "name": "rock_25",
+      "source": "valturyterrainasset.schem",
+      "path": "rocks/rock_25.litematic",
+      "size": [
+        7,
+        13,
+        7
+      ],
+      "blocks": 462,
+      "top_blocks": [
+        "light_gray_concrete_powder",
+        "andesite",
+        "stone",
+        "green_wool"
+      ]
+    }
+  ]
+}
